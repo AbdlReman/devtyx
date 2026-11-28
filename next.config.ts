@@ -43,6 +43,11 @@ const nextConfig: NextConfig = {
         destination: "/custom-web-development-services",
         permanent: true,
       },
+      {
+        source: "/services/custom-lms-development",
+        destination: "/custom-lms-development",
+        permanent: true,
+      },
     ];
   },
   async headers() {

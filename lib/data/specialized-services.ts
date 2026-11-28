@@ -11,6 +11,11 @@ export const specializedServices = [
     blurb: "Custom websites, web apps and portals with Next.js, React and Node.js — you own the code.",
   },
   {
+    label: "Custom LMS Development",
+    href: "/custom-lms-development",
+    blurb: "Learning platforms you own — SCORM, xAPI, live classes, SSO, payments and mobile apps.",
+  },
+  {
     label: "Enterprise App Development",
     href: "/enterprise-app-development",
     blurb: "Secure, scalable web, mobile, cloud and AI apps that integrate with your systems.",
