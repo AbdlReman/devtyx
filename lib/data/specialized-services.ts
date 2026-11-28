@@ -16,6 +16,11 @@ export const specializedServices = [
     blurb: "Learning platforms you own — SCORM, xAPI, live classes, SSO, payments and mobile apps.",
   },
   {
+    label: "CRM Software Development",
+    href: "/crm-software-development",
+    blurb: "Custom CRM systems with pipelines, automation, integrations and mobile — you own the code.",
+  },
+  {
     label: "Enterprise App Development",
     href: "/enterprise-app-development",
     blurb: "Secure, scalable web, mobile, cloud and AI apps that integrate with your systems.",

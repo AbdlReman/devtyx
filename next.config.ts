@@ -48,6 +48,11 @@ const nextConfig: NextConfig = {
         destination: "/custom-lms-development",
         permanent: true,
       },
+      {
+        source: "/services/crm-software-development",
+        destination: "/crm-software-development",
+        permanent: true,
+      },
     ];
   },
   async headers() {
