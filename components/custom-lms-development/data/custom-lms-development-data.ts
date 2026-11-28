@@ -259,26 +259,14 @@ export const whyChoose = [
   { title: "Support after launch", desc: "Monitoring, maintenance and a shared roadmap beyond go-live." },
 ];
 
-export const workHighlights = [
-  {
-    title: "Learning & education platforms",
-    desc: "Course catalogues, enrolments and admin workflows — patterns that carry into a full custom LMS.",
-    image: "/images/projects/Maidaan.JPG",
-    alt: "Education and learning-related platform work by DEVTYX",
-  },
-  {
-    title: "Multi-user product dashboards",
-    desc: "Roles, admin tools and reporting layers like the ones a production LMS needs day to day.",
-    image: "/images/projects/MyIdocUSA.JPG",
-    alt: "Multi-user web product dashboard built by DEVTYX",
-  },
-];
-
-export const workList = [
-  "BR Collins — DTC store for course materials and educational content, with course management and subscriptions",
-  "Company Books — multi-user SaaS with roles, orders and invoices — the admin layer pattern an LMS also needs",
-  "Related portfolio work across portals, marketplaces and mobile apps with progress and notification patterns",
-];
+export const caseStudy = {
+  category: "EdTech · Online Learning",
+  title: "BR Collins — Online learning store with course management and subscriptions",
+  desc: "DEVTYX built a direct-to-consumer platform for selling course materials and educational content online, including course management, subscriptions, user management and a MERN-stack back end — the closest published learning-platform work in our portfolio.",
+  image: "/images/projects/EcommerceWeb.JPG",
+  alt: "BR Collins online learning store built by DEVTYX",
+  href: "/portfolio/br-collins",
+};
 
 export const faqItems = [
   {

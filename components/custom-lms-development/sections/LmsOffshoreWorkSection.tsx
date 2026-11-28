@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { offshoreChecks, workHighlights, workList } from "../data/custom-lms-development-data";
+import { caseStudy, offshoreChecks } from "../data/custom-lms-development-data";
 
 export default function LmsOffshoreWorkSection() {
   return (
@@ -39,76 +39,52 @@ export default function LmsOffshoreWorkSection() {
 
         <div style={{ textAlign: "center", maxWidth: "640px", margin: "0 auto 2.5rem" }}>
           <div style={{ display: "flex", justifyContent: "center" }}>
-            <div className="lt-kicker">Portfolio</div>
+            <div className="lt-kicker">Case Study</div>
           </div>
           <h2 className="lt-h2">Custom LMS and Learning Platform Work from DEVTYX</h2>
-          <p className="lt-lead">
-            Closest relevant work from our portfolio — plus the multi-user patterns every LMS needs.
-          </p>
         </div>
 
         <div
-          style={{
-            display: "grid",
-            gap: "1.5rem",
-            gridTemplateColumns: "repeat(auto-fill, minmax(300px, 1fr))",
-            marginBottom: "2.5rem",
-          }}
+          className="lt-why-card"
+          style={{ maxWidth: "820px", margin: "0 auto", padding: 0, overflow: "hidden" }}
         >
-          {workHighlights.map((item) => (
-            <div key={item.title} className="lt-why-card" style={{ padding: 0, overflow: "hidden" }}>
-              {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img
-                src={item.image}
-                alt={item.alt}
-                width={800}
-                height={500}
-                loading="lazy"
-                style={{ width: "100%", height: "220px", objectFit: "cover", display: "block" }}
-              />
-              <div style={{ padding: "1.25rem 1.35rem 1.5rem" }}>
-                <h3 style={{ fontSize: "1rem", fontWeight: 700, color: "#111827", marginBottom: "0.5rem" }}>
-                  {item.title}
-                </h3>
-                <p style={{ fontSize: "0.86rem", color: "#6B7280", lineHeight: 1.7, margin: 0 }}>
-                  {item.desc}
-                </p>
-              </div>
-            </div>
-          ))}
-        </div>
-
-        <ul
-          style={{
-            maxWidth: "820px",
-            margin: "0 auto 2rem",
-            display: "grid",
-            gap: "0.65rem",
-            listStyle: "none",
-            padding: 0,
-          }}
-        >
-          {workList.map((item) => (
-            <li
-              key={item}
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img
+            src={caseStudy.image}
+            alt={caseStudy.alt}
+            width={1200}
+            height={640}
+            loading="lazy"
+            style={{ width: "100%", height: "260px", objectFit: "cover", display: "block" }}
+          />
+          <div style={{ padding: "2rem" }}>
+            <div
               style={{
-                fontSize: "0.9rem",
-                color: "#4B5563",
-                lineHeight: 1.65,
-                display: "flex",
-                gap: "0.55rem",
+                fontSize: "0.72rem",
+                fontWeight: 700,
+                letterSpacing: "0.06em",
+                color: "#6C4CFF",
+                marginBottom: "0.75rem",
+                textTransform: "uppercase",
               }}
             >
-              <span style={{ color: "#6C4CFF", fontWeight: 700 }}>•</span>
-              <span>{item}</span>
-            </li>
-          ))}
-        </ul>
-
-        <div style={{ textAlign: "center" }}>
-          <Link href="/portfolio" className="lt-btn">
-            Browse Full Portfolio →
-          </Link>
+              {caseStudy.category}
+            </div>
+            <h3 style={{ fontSize: "1.35rem", fontWeight: 800, color: "#111827", marginBottom: "0.85rem" }}>
+              {caseStudy.title}
+            </h3>
+            <p style={{ fontSize: "0.95rem", color: "#4B5563", lineHeight: 1.8, marginBottom: "1.5rem" }}>
+              {caseStudy.desc}
+            </p>
+            <div style={{ display: "flex", gap: "1rem", flexWrap: "wrap" }}>
+              <Link href={caseStudy.href} className="lt-btn">
+                View BR Collins →
+              </Link>
+              <Link href="/reviews" className="lt-svc-link" style={{ alignSelf: "center" }}>
+                Read client reviews →
+              </Link>
+            </div>
+          </div>
         </div>
       </div>
     </section>
