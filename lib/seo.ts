@@ -7,14 +7,36 @@ export const BUSINESS_EMAIL = "support@devtyx.com";
 export const BUSINESS_PHONE = "+92-302-005-8237";
 export const BUSINESS_PHONE_E164 = "+923020058237";
 export const BUSINESS_ADDRESS = {
-  streetAddress: "3217 Blackstone Run",
-  addressLocality: "Lawrenceville",
-  addressRegion: "GA",
-  postalCode: "30043",
-  addressCountry: "US",
-  /** Single-line NAP string used in footer / contact UI */
-  formatted: "3217 Blackstone Run, Lawrenceville, GA 30043",
+  streetAddress: "DK 892/D, Dhoke Kashmirian",
+  addressLocality: "Rawalpindi",
+  addressRegion: "Punjab",
+  postalCode: "",
+  addressCountry: "PK",
+  /** Primary NAP string used in footer / schema */
+  formatted: "DK 892/D, Dhoke Kashmirian, Rawalpindi",
 } as const;
+
+/** Offices shown on contact / footer (primary first). */
+export const BUSINESS_OFFICES = [
+  {
+    formatted: "DK 892/D, Dhoke Kashmirian, Rawalpindi",
+    detail: "Office — Rawalpindi",
+    streetAddress: "DK 892/D, Dhoke Kashmirian",
+    addressLocality: "Rawalpindi",
+    addressRegion: "Punjab",
+    postalCode: "",
+    addressCountry: "PK",
+  },
+  {
+    formatted: "Blue Area, Islamabad",
+    detail: "Office — Islamabad",
+    streetAddress: "Blue Area",
+    addressLocality: "Islamabad",
+    addressRegion: "Islamabad Capital Territory",
+    postalCode: "",
+    addressCountry: "PK",
+  },
+] as const;
 
 export const SOCIAL_PROFILES = [
   "https://www.facebook.com/devtyx/",
@@ -107,14 +129,14 @@ export function organizationJsonLd() {
     logo: `${SITE_URL}/images/logo.png`,
     email: BUSINESS_EMAIL,
     telephone: BUSINESS_PHONE,
-    address: {
+    address: BUSINESS_OFFICES.map((office) => ({
       "@type": "PostalAddress",
-      streetAddress: BUSINESS_ADDRESS.streetAddress,
-      addressLocality: BUSINESS_ADDRESS.addressLocality,
-      addressRegion: BUSINESS_ADDRESS.addressRegion,
-      postalCode: BUSINESS_ADDRESS.postalCode,
-      addressCountry: BUSINESS_ADDRESS.addressCountry,
-    },
+      streetAddress: office.streetAddress,
+      addressLocality: office.addressLocality,
+      addressRegion: office.addressRegion,
+      ...(office.postalCode ? { postalCode: office.postalCode } : {}),
+      addressCountry: office.addressCountry,
+    })),
     sameAs: [...SOCIAL_PROFILES],
   };
 }

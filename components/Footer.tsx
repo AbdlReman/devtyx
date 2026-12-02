@@ -1,6 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
-import { BUSINESS_ADDRESS, BUSINESS_EMAIL, BUSINESS_PHONE } from "@/lib/seo";
+import { BUSINESS_EMAIL, BUSINESS_OFFICES, BUSINESS_PHONE } from "@/lib/seo";
 
 const socialIcons: Record<string, React.ReactNode> = {
   ig: (
@@ -114,15 +114,15 @@ export default function Footer() {
                 </svg>
                 <span className="footer-contact-text">{BUSINESS_PHONE}</span>
               </li>
-              <li className="footer-contact-row">
-                <svg width="14" height="14" fill="none" viewBox="0 0 24 24" className="footer-contact-icon">
-                  <path d="M12 21s7-6.5 7-12a7 7 0 10-14 0c0 5.5 7 12 7 12z" stroke="currentColor" strokeWidth="1.8" strokeLinejoin="round" />
-                  <circle cx="12" cy="9" r="2.5" stroke="currentColor" strokeWidth="1.8" />
-                </svg>
-                <span className="footer-contact-text">
-                  {BUSINESS_ADDRESS.formatted}
-                </span>
-              </li>
+              {BUSINESS_OFFICES.map((office) => (
+                <li key={office.formatted} className="footer-contact-row">
+                  <svg width="14" height="14" fill="none" viewBox="0 0 24 24" className="footer-contact-icon">
+                    <path d="M12 21s7-6.5 7-12a7 7 0 10-14 0c0 5.5 7 12 7 12z" stroke="currentColor" strokeWidth="1.8" strokeLinejoin="round" />
+                    <circle cx="12" cy="9" r="2.5" stroke="currentColor" strokeWidth="1.8" />
+                  </svg>
+                  <span className="footer-contact-text">{office.formatted}</span>
+                </li>
+              ))}
             </ul>
             <Link href="/contact" className="lt-btn" style={{ fontSize: "0.82rem", padding: "0.7rem 1.25rem", justifyContent: "center" }}>
               Get a Free Quote

@@ -1,6 +1,6 @@
 ﻿"use client";
 
-import { BUSINESS_ADDRESS, BUSINESS_EMAIL, BUSINESS_PHONE } from "@/lib/seo";
+import { BUSINESS_EMAIL, BUSINESS_OFFICES, BUSINESS_PHONE } from "@/lib/seo";
 
 const infoCards = [
   {
@@ -43,9 +43,10 @@ const infoCards = [
   },
 ];
 
-const offices = [
-  { city: BUSINESS_ADDRESS.formatted, detail: "Headquarters — DEVTYX LLC" },
-] as const;
+const offices = BUSINESS_OFFICES.map((office) => ({
+  city: office.formatted,
+  detail: office.detail,
+}));
 
 export default function ContactInfoPanel() {
   return (
