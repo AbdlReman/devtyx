@@ -31,6 +31,7 @@ const serviceLinks: ServiceNavItem[] = [
       { label: "Custom Web Development", href: "/custom-web-development-services" },
       { label: "Custom LMS Development", href: "/custom-lms-development" },
       { label: "CRM Software Development", href: "/crm-software-development" },
+      { label: "Crowdfunding Website Development", href: "/crowdfunding-website-development" },
     ],
   },
   {

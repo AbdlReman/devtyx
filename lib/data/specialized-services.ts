@@ -21,6 +21,11 @@ export const specializedServices = [
     blurb: "Custom CRM systems with pipelines, automation, integrations and mobile — you own the code.",
   },
   {
+    label: "Crowdfunding Website Development",
+    href: "/crowdfunding-website-development",
+    blurb: "Donation, reward and equity crowdfunding platforms with secure payments, KYC and admin tools.",
+  },
+  {
     label: "Enterprise App Development",
     href: "/enterprise-app-development",
     blurb: "Secure, scalable web, mobile, cloud and AI apps that integrate with your systems.",

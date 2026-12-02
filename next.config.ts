@@ -53,6 +53,11 @@ const nextConfig: NextConfig = {
         destination: "/crm-software-development",
         permanent: true,
       },
+      {
+        source: "/services/crowdfunding-website-development",
+        destination: "/crowdfunding-website-development",
+        permanent: true,
+      },
     ];
   },
   async headers() {
