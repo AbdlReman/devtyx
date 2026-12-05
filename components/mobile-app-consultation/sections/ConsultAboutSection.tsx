@@ -10,7 +10,7 @@ export default function ConsultAboutSection() {
           </div>
           <h2 className="lt-h2">Experienced Mobile App Development Consultants</h2>
           <p className="lt-lead" style={{ textAlign: "left" }}>
-            Since 2019, DEVTYX has helped startups and growing businesses turn ideas into digital
+            Since 2021, DEVTYX has helped startups and growing businesses turn ideas into digital
             products that scale. Our team has delivered 70+ web, mobile, cloud and AI products for
             120+ clients across 23+ countries, from fintech and healthcare to e-commerce, travel and media.
           </p>

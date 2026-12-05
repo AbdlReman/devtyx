@@ -110,7 +110,7 @@ export const whyChoose = [
   "Transparent communication with a dedicated project manager",
   "Fast kickoff — projects usually start within about 2 weeks",
   "Flexible engagement — fixed-price projects or monthly retainers",
-  "17+ years delivering digital products since 2009",
+  "5+ years delivering digital products since 2021",
 ];
 
 export const processSteps = [

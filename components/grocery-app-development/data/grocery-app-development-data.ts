@@ -132,7 +132,7 @@ export const ourServices = [
 ];
 
 export const whyChoose = [
-  "17+ years of experience — building digital products since 2009",
+  "5+ years of experience — building digital products since 2021",
   "Full lifecycle partner — discovery → design → engineering → deployment",
   "Built for peak demand — architecture ready for flash sales and holiday spikes",
   "Transparent communication — dedicated project manager and regular updates",
