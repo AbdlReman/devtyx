@@ -299,13 +299,15 @@ export const choosePartnerQuestions = [
   },
 ];
 
+/** Images taken from live /portfolio project cards (Cloudinary). */
 export const portfolioProjects = [
   {
     title: "Node PropTech",
     desc: "A compliance-native real estate platform with identity verification, KYC and AML checks and an investor dashboard.",
     stack: "Next.js, React, TypeScript, Tailwind CSS, Contentful, Node.js, MongoDB",
     href: "/portfolio/node-proptech",
-    image: "/images/projects/EcommerceWeb.JPG",
+    image:
+      "https://res.cloudinary.com/aa3ibz2c/image/upload/v1788349894/ez-process-solution/mhlrpoizb9a0xogkpu1k.jpg",
     alt: "Node PropTech real estate platform built with Next.js and React by DEVTYX",
   },
   {
@@ -313,7 +315,8 @@ export const portfolioProjects = [
     desc: "A full-stack multi-vendor marketplace with vendor onboarding and dashboards.",
     stack: "Next.js, React, Node.js, MongoDB, TypeScript, Tailwind CSS",
     href: "/portfolio/ifi-lifestyle",
-    image: "/images/projects/ifilifestyle.PNG",
+    image:
+      "https://res.cloudinary.com/ldl4gf70/image/upload/v1790242913/ez-process-solution/ingyummexrzvh93bkgdb.jpg",
     alt: "IFI Lifestyle marketplace built with Next.js and React by DEVTYX",
   },
   {
@@ -321,7 +324,8 @@ export const portfolioProjects = [
     desc: "A multi-vendor marketplace with seller onboarding and review before listings go live.",
     stack: "Next.js, React, Node.js, MongoDB, TypeScript, Tailwind CSS",
     href: "/portfolio/al-haram-store",
-    image: "/images/projects/alharam.PNG",
+    image:
+      "https://res.cloudinary.com/ldl4gf70/image/upload/v1790243285/ez-process-solution/pevz4omfrsgenggucyvi.jpg",
     alt: "Al Haram Store multi-vendor marketplace built with React by DEVTYX",
   },
   {
@@ -329,7 +333,8 @@ export const portfolioProjects = [
     desc: "A full-stack eCommerce store with filtering and local SEO.",
     stack: "Next.js, React, Node.js, MongoDB, TypeScript, Tailwind CSS",
     href: "/portfolio/branded-thrift",
-    image: "/images/projects/EcommerceWeb.JPG",
+    image:
+      "https://res.cloudinary.com/ldl4gf70/image/upload/v1790243205/ez-process-solution/jzocdzoswrnzrmopvibw.jpg",
     alt: "Branded Thrift eCommerce store built with Next.js by DEVTYX",
   },
   {
@@ -337,7 +342,8 @@ export const portfolioProjects = [
     desc: "A B2B surgical instrument catalogue with a quote builder.",
     stack: "Next.js, React, Node.js, MongoDB, TypeScript, Tailwind CSS",
     href: "/portfolio/value-surgical",
-    image: "/images/projects/EcommerceWeb.JPG",
+    image:
+      "https://res.cloudinary.com/ldl4gf70/image/upload/v1790243092/ez-process-solution/gafonnoigjke5lcj9wbv.jpg",
     alt: "Value Surgical B2B catalogue built with React by DEVTYX",
   },
   {
@@ -345,36 +351,54 @@ export const portfolioProjects = [
     desc: "A corporate lead-generation website for a construction company in Oklahoma.",
     stack: "Next.js, React, TypeScript, Tailwind CSS",
     href: "/portfolio/build-victory",
-    image: "/images/projects/VictoryVillas.JPG",
+    image:
+      "https://res.cloudinary.com/ldl4gf70/image/upload/v1790243599/ez-process-solution/z8d9igehtl5tzokgbkpx.jpg",
     alt: "Victory Builders corporate website built with Next.js by DEVTYX",
   },
-];
-
-export const moreProjects = [
   {
     title: "Company Books",
-    desc: "Production-grade business management SaaS covering inventory, orders, invoices and users — React, Node.js, Express.js, MongoDB.",
+    desc: "Production-grade business management SaaS covering inventory, orders, invoices and users.",
+    stack: "React, Node.js, Express.js, MongoDB",
     href: "/portfolio/company-books",
+    image:
+      "https://res.cloudinary.com/aa3ibz2c/image/upload/v1788419702/ez-process-solution/xc5ovlsttfmptjpyyvit.webp",
+    alt: "Company Books business management SaaS built with React by DEVTYX",
   },
   {
     title: "BR Collins",
-    desc: "Direct-to-consumer eCommerce for online courses and educational content — React, Node.js, Express.js, MongoDB.",
+    desc: "Direct-to-consumer eCommerce for online courses and educational content.",
+    stack: "React, Node.js, Express.js, MongoDB",
     href: "/portfolio/br-collins",
+    image:
+      "https://res.cloudinary.com/aa3ibz2c/image/upload/v1788419681/ez-process-solution/ziscyfam2ywgir4m53nb.webp",
+    alt: "BR Collins online learning store built with React by DEVTYX",
   },
   {
     title: "LeafEM",
-    desc: "Plant care service management with a React Native mobile app and a React admin dashboard — React Native, React, Node.js, Express.js, MongoDB.",
+    desc: "Plant care service management with a React Native mobile app and a React admin dashboard.",
+    stack: "React Native, React, Node.js, Express.js, MongoDB",
     href: "/portfolio/leafem",
+    image:
+      "https://res.cloudinary.com/aa3ibz2c/image/upload/v1788419605/ez-process-solution/t5zkghpvqaocq6fx4fdc.jpg",
+    alt: "LeafEM plant care app built with React Native by DEVTYX",
   },
   {
     title: "ENT & Rhinoplasty Hub",
-    desc: "Medical clinic website with service pages and appointment requests — Next.js, React, Bootstrap, Vercel.",
+    desc: "Medical clinic website with service pages and appointment requests.",
+    stack: "Next.js, React, Bootstrap, Vercel",
     href: "/portfolio/ent-rhinoplasty-hub",
+    image:
+      "https://res.cloudinary.com/ldl4gf70/image/upload/v1790243525/ez-process-solution/qmpfwi8ypukn0dmsrqdf.jpg",
+    alt: "ENT and Rhinoplasty Hub clinic website built with Next.js by DEVTYX",
   },
   {
     title: "Moda Fashion Hub",
-    desc: "Multi-author fashion and beauty publishing platform — Next.js, React, Node.js, MongoDB, Tailwind CSS.",
+    desc: "Multi-author fashion and beauty publishing platform.",
+    stack: "Next.js, React, Node.js, MongoDB, Tailwind CSS",
     href: "/portfolio/moda-fashion-hub",
+    image:
+      "https://res.cloudinary.com/ldl4gf70/image/upload/v1790243391/ez-process-solution/fdf1qxg3508myzojm3e6.jpg",
+    alt: "Moda Fashion Hub publishing platform built with Next.js by DEVTYX",
   },
 ];
 

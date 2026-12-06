@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { moreProjects, portfolioProjects, testimonials } from "../data/outsource-react-development-data";
+import { portfolioProjects, testimonials } from "../data/outsource-react-development-data";
 
 export default function ReactWorkSection() {
   return (
@@ -37,7 +37,7 @@ export default function ReactWorkSection() {
                 width={800}
                 height={500}
                 loading="lazy"
-                style={{ width: "100%", height: "200px", objectFit: "cover", display: "block" }}
+                style={{ width: "100%", height: "200px", objectFit: "cover", objectPosition: "top", display: "block" }}
               />
               <div style={{ padding: "1.25rem 1.35rem 1.5rem" }}>
                 <h3 style={{ fontSize: "1rem", fontWeight: 700, color: "#111827", marginBottom: "0.5rem" }}>
@@ -53,38 +53,6 @@ export default function ReactWorkSection() {
             </Link>
           ))}
         </div>
-
-        <ul
-          style={{
-            maxWidth: "860px",
-            margin: "0 auto 2rem",
-            display: "grid",
-            gap: "0.75rem",
-            listStyle: "none",
-            padding: 0,
-          }}
-        >
-          {moreProjects.map((item) => (
-            <li key={item.title}>
-              <Link
-                href={item.href}
-                style={{
-                  fontSize: "0.9rem",
-                  color: "#4B5563",
-                  lineHeight: 1.65,
-                  display: "flex",
-                  gap: "0.55rem",
-                  textDecoration: "none",
-                }}
-              >
-                <span style={{ color: "#6C4CFF", fontWeight: 700 }}>•</span>
-                <span>
-                  <strong style={{ color: "#111827" }}>{item.title}</strong> — {item.desc}
-                </span>
-              </Link>
-            </li>
-          ))}
-        </ul>
 
         <div style={{ textAlign: "center", marginBottom: "3.5rem" }}>
           <Link href="/portfolio" className="lt-btn">
