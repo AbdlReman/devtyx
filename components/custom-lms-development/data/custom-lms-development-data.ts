@@ -263,8 +263,6 @@ export const caseStudy = {
   category: "EdTech · Online Learning",
   title: "BR Collins — Online learning store with course management and subscriptions",
   desc: "DEVTYX built a direct-to-consumer platform for selling course materials and educational content online, including course management, subscriptions, user management and a MERN-stack back end — the closest published learning-platform work in our portfolio.",
-  image: "/images/projects/EcommerceWeb.JPG",
-  alt: "BR Collins online learning store built by DEVTYX",
   href: "/portfolio/br-collins",
 };
 
