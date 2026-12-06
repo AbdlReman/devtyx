@@ -4695,6 +4695,125 @@ body {
 }
 .lt-pricing-feature-icon { color: #6C4CFF; flex-shrink: 0; }
 
+/* ── Portfolio related services ─────────────────────────── */
+.portfolio-related-services-grid {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+.portfolio-related-service-card {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  height: 100%;
+}
+
+/* ── Home specialized offerings ─────────────────────────── */
+.home-offerings-wrap {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.65rem;
+}
+.home-offerings-carousel {
+  display: none;
+}
+.home-offerings-track {
+  display: flex;
+  gap: 0.75rem;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-padding-inline: 1rem;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+  padding: 0.15rem 0.15rem 0.35rem;
+}
+.home-offerings-track::-webkit-scrollbar {
+  display: none;
+}
+.home-offerings-slide {
+  flex: 0 0 min(78vw, 280px);
+  scroll-snap-align: start;
+  min-height: 9.5rem;
+  display: flex;
+  flex-direction: column;
+}
+.home-offerings-slide-title {
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: #111827;
+  line-height: 1.35;
+  margin-bottom: 0.4rem;
+}
+.home-offerings-slide-blurb {
+  font-size: 0.78rem;
+  color: #6b7280;
+  line-height: 1.55;
+  margin: 0 0 0.75rem;
+  flex: 1;
+}
+.home-offerings-slide-cta {
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: #6c4cff;
+}
+.home-offerings-controls {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  margin-top: 1rem;
+}
+.home-offerings-nav {
+  width: 2.25rem;
+  height: 2.25rem;
+  border-radius: 999px;
+  border: 1px solid #e5e7eb;
+  background: #fff;
+  color: #111827;
+  font-size: 0.95rem;
+  font-weight: 700;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+.home-offerings-nav:disabled {
+  opacity: 0.35;
+  cursor: default;
+}
+.home-offerings-dots {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.35rem;
+  flex-wrap: wrap;
+  max-width: 70%;
+}
+.home-offerings-dot {
+  width: 0.45rem;
+  height: 0.45rem;
+  border-radius: 999px;
+  border: none;
+  padding: 0;
+  background: #d1d5db;
+  cursor: pointer;
+  transition: width 0.2s, background 0.2s;
+}
+.home-offerings-dot.is-active {
+  width: 1.1rem;
+  background: #6c4cff;
+}
+@media (max-width: 639px) {
+  .home-offerings-wrap {
+    display: none;
+  }
+  .home-offerings-carousel {
+    display: block;
+  }
+}
+
 /* ── Responsive grid helpers ────────────────────────────── */
 @media (max-width: 1023px) {
   .lt-portfolio-grid { grid-template-columns: repeat(2, minmax(0,1fr)) !important; }
@@ -4704,6 +4823,7 @@ body {
   .lt-detail-split    { grid-template-columns: 1fr !important; }
   .lt-detail-hero-grid { grid-template-columns: 1fr !important; }
   .lt-pricing-grid    { grid-template-columns: repeat(2, minmax(0,1fr)) !important; }
+  .portfolio-related-services-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (max-width: 639px) {
   .lt-portfolio-grid { grid-template-columns: minmax(0,1fr) !important; }
@@ -4712,6 +4832,7 @@ body {
   .lt-process-grid    { grid-template-columns: minmax(0,1fr) !important; }
   .lt-testimonials-grid { grid-template-columns: minmax(0,1fr) !important; }
   .lt-form-2col       { grid-template-columns: minmax(0,1fr) !important; }
+  .portfolio-related-services-grid { grid-template-columns: minmax(0, 1fr); gap: 0.85rem; }
 }
 @media (min-width: 1024px) {
   .lt-detail-split    { grid-template-columns: 1.1fr 0.9fr !important; align-items: start !important; }

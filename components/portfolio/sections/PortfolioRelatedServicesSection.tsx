@@ -14,27 +14,39 @@ export default function PortfolioRelatedServicesSection() {
             Browse specialized mobile and product offerings connected to the work in our portfolio.
           </p>
         </div>
-        <div
-          style={{
-            display: "flex",
-            flexWrap: "wrap",
-            justifyContent: "center",
-            gap: "0.65rem",
-          }}
-        >
+
+        <div className="portfolio-related-services-grid">
           {specializedServices.map((s) => (
             <Link
               key={s.href}
               href={s.href}
-              className="lt-tech-tag"
-              style={{
-                textDecoration: "none",
-                padding: "0.55rem 1rem",
-                fontSize: "0.82rem",
-                fontWeight: 600,
-              }}
+              className="lt-why-card portfolio-related-service-card"
+              style={{ textDecoration: "none", color: "inherit" }}
             >
-              {s.label}
+              <div
+                style={{
+                  fontSize: "0.95rem",
+                  fontWeight: 700,
+                  color: "#111827",
+                  marginBottom: "0.45rem",
+                  lineHeight: 1.35,
+                }}
+              >
+                {s.label}
+              </div>
+              <p
+                style={{
+                  fontSize: "0.82rem",
+                  color: "#6B7280",
+                  lineHeight: 1.65,
+                  margin: "0 0 0.75rem",
+                }}
+              >
+                {s.blurb}
+              </p>
+              <span style={{ fontSize: "0.8rem", fontWeight: 600, color: "#6C4CFF" }}>
+                Explore →
+              </span>
             </Link>
           ))}
         </div>
