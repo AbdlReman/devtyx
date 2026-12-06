@@ -30,8 +30,8 @@ export default function LmsWhatIsSection() {
         >
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
-            src="/images/banerwebportfolio_3.png"
-            alt="DEVTYX designers and developers reviewing a custom LMS course dashboard with a client"
+            src="https://res.cloudinary.com/aa3ibz2c/image/upload/v1788419681/ez-process-solution/ziscyfam2ywgir4m53nb.webp"
+            alt="Custom LMS development — learning platform design and delivery"
             width={1600}
             height={900}
             loading="eager"
