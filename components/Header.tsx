@@ -29,6 +29,7 @@ const serviceLinks: ServiceNavItem[] = [
     subItems: [
       { label: "Software Development Partner", href: "/software-development-partner" },
       { label: "Custom Web Development", href: "/custom-web-development-services" },
+      { label: "React Development", href: "/outsource-react-development" },
       { label: "Custom LMS Development", href: "/custom-lms-development" },
       { label: "CRM Software Development", href: "/crm-software-development" },
       { label: "Crowdfunding Website Development", href: "/crowdfunding-website-development" },

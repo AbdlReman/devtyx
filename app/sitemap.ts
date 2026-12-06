@@ -35,6 +35,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     "/enterprise-app-development",
     "/software-development-partner",
     "/custom-web-development-services",
+    "/outsource-react-development",
     "/custom-lms-development",
     "/crm-software-development",
     "/crowdfunding-website-development",

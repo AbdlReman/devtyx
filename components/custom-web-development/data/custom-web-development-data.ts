@@ -71,6 +71,11 @@ export const webServices = [
     href: "/enterprise-app-development",
   },
   {
+    title: "Outsource React Development",
+    desc: "Dedicated React teams, staff augmentation or fixed-scope projects for SPAs, Next.js sites and React Native apps — you own the code.",
+    href: "/outsource-react-development",
+  },
+  {
     title: "SaaS Platform Development",
     desc: "Multi-tenant architecture, subscription billing, admin consoles and analytics. We build an MVP first when that is the smarter path.",
     href: "/app-development-for-startups",
