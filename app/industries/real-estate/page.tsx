@@ -1,16 +1,33 @@
 import type { Metadata } from "next";
-import IndustryLanding from "@/components/industries/hub/IndustryLanding";
-import { coreIndustries } from "@/components/industries/hub/data/industries-hub-data";
+import RealEstateContent from "@/components/industries/real-estate/RealEstateContent";
+import { faqItems } from "@/components/industries/real-estate/data/real-estate-data";
 import JsonLd from "@/components/seo/JsonLd";
-import { breadcrumbJsonLd, buildMetadata } from "@/lib/seo";
+import {
+  BUSINESS_EMAIL,
+  BUSINESS_PHONE,
+  SITE_NAME,
+  SITE_URL,
+  breadcrumbJsonLd,
+  buildMetadata,
+  faqJsonLd,
+} from "@/lib/seo";
 
-const industry = coreIndustries.find((item) => item.href === "/industries/real-estate")!;
+const ogImage = "/images/industries/NODEPROPTECT.jpg";
 
 export const metadata: Metadata = buildMetadata({
-  title: industry.seoTitle,
-  description: industry.seoDescription,
-  path: industry.href,
-  image: industry.image,
+  title: "Real Estate & PropTech Website Development Services | Property Portals & SEO | DEVTYX",
+  description:
+    "Custom real estate websites, property listing portals, PropTech platforms, and local SEO for brokerages, developers, and agencies. Built for speed by DEVTYX.",
+  path: "/industries/real-estate",
+  image: ogImage,
+  keywords: [
+    "real estate website development",
+    "PropTech development",
+    "property listing portal",
+    "brokerage website",
+    "real estate SEO",
+    "property management portal",
+  ],
 });
 
 export default function RealEstateIndustryPage() {
@@ -20,10 +37,32 @@ export default function RealEstateIndustryPage() {
         data={breadcrumbJsonLd([
           { name: "Home", path: "/" },
           { name: "Industries", path: "/industries" },
-          { name: industry.title, path: industry.href },
+          { name: "Real Estate Website Development", path: "/industries/real-estate" },
         ])}
       />
-      <IndustryLanding industry={industry} />
+      <JsonLd
+        data={{
+          "@context": "https://schema.org",
+          "@type": "Service",
+          name: "Real Estate & PropTech Website Development",
+          description:
+            "Custom real estate websites, property listing portals, PropTech platforms, and local SEO for brokerages, developers, and agencies.",
+          url: `${SITE_URL}/industries/real-estate`,
+          image: `${SITE_URL}${ogImage}`,
+          provider: {
+            "@type": "Organization",
+            name: SITE_NAME,
+            url: SITE_URL,
+            foundingDate: "2021",
+            email: BUSINESS_EMAIL,
+            telephone: BUSINESS_PHONE,
+          },
+          areaServed: "Worldwide",
+          serviceType: "Real Estate Website Development",
+        }}
+      />
+      <JsonLd data={faqJsonLd(faqItems)} />
+      <RealEstateContent />
     </>
   );
 }

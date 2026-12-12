@@ -119,16 +119,18 @@ export const coreIndustries: IndustryCard[] = [
   {
     title: "Real Estate & PropTech",
     href: "/industries/real-estate",
-    seoTitle: "Real Estate & PropTech Development | Listings & Portals | DEVTYX",
+    seoTitle: "Real Estate & PropTech Website Development Services | Property Portals & SEO | DEVTYX",
     seoDescription:
-      "DEVTYX builds fast property listing platforms, search filters, lead-capture portals, and custom PropTech tools for agencies and developers.",
+      "Custom real estate websites, property listing portals, PropTech platforms, and local SEO for brokerages, developers, and agencies. Built for speed by DEVTYX.",
     description:
       "Fast property listing platforms, interactive search filters, lead-capture portals, and custom PropTech tools for agencies and developers.",
-    image:
-      "https://res.cloudinary.com/aa3ibz2c/image/upload/v1788349894/ez-process-solution/mhlrpoizb9a0xogkpu1k.jpg",
-    imageAlt: "Node PropTech real estate platform",
-    imagePosition: "top",
-    featured: [{ title: "Node PropTech", href: "/portfolio/node-proptech" }],
+    image: "/images/industries/NODEPROPTECT.jpg",
+    imageAlt: "Node PropTech platform on a laptop and phone",
+    imagePosition: "center",
+    featured: [
+      { title: "Node PropTech", href: "/portfolio/node-proptech" },
+      { title: "Victory Builders", href: "/portfolio/build-victory" },
+    ],
     cta: "Explore Real Estate Solutions →",
   },
   {
