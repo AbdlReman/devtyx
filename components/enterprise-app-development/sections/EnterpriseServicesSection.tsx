@@ -48,6 +48,11 @@ export default function EnterpriseServicesSection() {
         <div style={{ textAlign: "center", marginTop: "2.75rem" }}>
           <p className="lt-lead" style={{ marginBottom: "1.25rem", maxWidth: "520px", marginLeft: "auto", marginRight: "auto" }}>
             Not sure which service fits? Tell us your challenge and we will map it to the right solution.
+            For a dedicated cross-platform mobile team, see{" "}
+            <Link href="/outsource-react-native-development" style={{ color: "#6C4CFF", fontWeight: 600 }}>
+              Outsource React Native Development
+            </Link>
+            .
           </p>
           <Link href="/contact" className="lt-btn">
             Talk to an Enterprise Architect →

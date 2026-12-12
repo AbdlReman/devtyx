@@ -31,6 +31,11 @@ export const specializedServices = [
     blurb: "Donation, reward and equity crowdfunding platforms with secure payments, KYC and admin tools.",
   },
   {
+    label: "Outsource React Native Development",
+    href: "/outsource-react-native-development",
+    blurb: "Dedicated React Native engineers for iOS and Android from one codebase. You own the code.",
+  },
+  {
     label: "Enterprise App Development",
     href: "/enterprise-app-development",
     blurb: "Secure, scalable web, mobile, cloud and AI apps that integrate with your systems.",

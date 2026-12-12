@@ -1,4 +1,5 @@
 import Image from "next/image";
+import Link from "next/link";
 import { comparisonTable } from "../data/native-app-development-data";
 
 export default function NativeVsCrossSection() {
@@ -47,6 +48,13 @@ export default function NativeVsCrossSection() {
             </tbody>
           </table>
         </div>
+        <p className="lt-lead" style={{ marginTop: "1.75rem", textAlign: "center" }}>
+          If one shared codebase is the better fit, see our{" "}
+          <Link href="/outsource-react-native-development" style={{ color: "#6C4CFF", fontWeight: 600 }}>
+            outsource React Native development
+          </Link>{" "}
+          team.
+        </p>
       </div>
     </section>
   );

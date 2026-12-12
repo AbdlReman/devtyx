@@ -84,6 +84,11 @@ export const partnerServices = [
     href: "/services/mobile-experience",
   },
   {
+    title: "Outsource React Native Development",
+    desc: "Dedicated React Native engineers for iOS and Android from one codebase — a full product team, staff augmentation, or a fixed-scope MVP.",
+    href: "/outsource-react-native-development",
+  },
+  {
     title: "MVP Development for Startups",
     desc: "A focused first release that tests your idea with real users and investors — built so it can scale instead of being thrown away.",
     href: "/app-development-for-startups",

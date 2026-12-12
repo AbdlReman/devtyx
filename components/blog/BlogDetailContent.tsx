@@ -62,7 +62,27 @@ export default function BlogDetailContent({
               />
             </div>
 
+            {post.slug === "outsource-react-native-app-development" && (
+              <p style={{ fontSize: "1.02rem", lineHeight: 1.75, color: "#374151", marginBottom: "1.75rem" }}>
+                Need a team to build it? DEVTYX provides{" "}
+                <Link href="/outsource-react-native-development" style={{ color: "#6C4CFF", fontWeight: 700 }}>
+                  outsource React Native development
+                </Link>{" "}
+                — dedicated iOS and Android engineers, consulting, and full-cycle delivery from one codebase.
+              </p>
+            )}
+
             <BlogHtmlContent html={post.content} />
+
+            {post.slug === "outsource-react-native-app-development" && (
+              <p style={{ fontSize: "1.02rem", lineHeight: 1.75, color: "#374151", marginTop: "2.25rem" }}>
+                Ready to hire the team?{" "}
+                <Link href="/outsource-react-native-development" style={{ color: "#6C4CFF", fontWeight: 700 }}>
+                  Outsource React Native development
+                </Link>{" "}
+                to DEVTYX for a dedicated cross-platform squad or a single senior engineer — you own the code.
+              </p>
+            )}
 
             <div style={{ marginTop: "3rem", paddingTop: "2rem", borderTop: "1px solid #E5E7EB" }}>
               <Link href="/blog" style={{ fontSize: "0.85rem", color: "#6C4CFF", fontWeight: 600, textDecoration: "none" }}>
