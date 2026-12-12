@@ -236,7 +236,7 @@ export default function HealthcareContent() {
             </div>
             <div
               className="lt-portfolio-grid"
-              style={{ display: "grid", gap: "1.5rem", gridTemplateColumns: "repeat(2, minmax(0, 1fr))" }}
+              style={{ display: "grid", gap: "1.5rem", gridTemplateColumns: "repeat(3, minmax(0, 1fr))" }}
             >
               {portfolioProjects.map((project) => (
                 <Link key={project.href} href={project.href} className="lt-card">
@@ -245,7 +245,7 @@ export default function HealthcareContent() {
                       src={project.image}
                       alt={project.alt}
                       fill
-                      sizes="(max-width: 639px) 100vw, 50vw"
+                      sizes="(max-width: 639px) 100vw, 33vw"
                       className="object-cover"
                       style={{ objectPosition: project.position }}
                       unoptimized={!isOptimizableImageSrc(project.image)}
