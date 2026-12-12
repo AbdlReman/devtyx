@@ -146,7 +146,11 @@ export const coreIndustries: IndustryCard[] = [
       "https://res.cloudinary.com/aa3ibz2c/image/upload/v1788419681/ez-process-solution/ziscyfam2ywgir4m53nb.webp",
     imageAlt: "BR Collins online course store",
     imagePosition: "top",
-    featured: [{ title: "BR Collins", href: "/portfolio/br-collins" }],
+    featured: [
+      { title: "BR Collins", href: "/portfolio/br-collins" },
+      { title: "Quran Reading System", href: "/portfolio/quran-reading-system" },
+      { title: "Qurvia Islamic Center", href: "/portfolio/qurvia-islamic-center" },
+    ],
     cta: "Explore Education Solutions →",
   },
 ];

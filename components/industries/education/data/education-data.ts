@@ -70,6 +70,22 @@ export const portfolioProjects = [
     alt: "BR Collins online course store",
     position: "top",
   },
+  {
+    title: "Quran Reading System",
+    desc: "Islamic education website built for Quran courses, program discovery, and student enrollment.",
+    href: "/portfolio/quran-reading-system",
+    image: "/images/industries/quranreadingsystem.jpg",
+    alt: "Quran Reading System course website",
+    position: "center",
+  },
+  {
+    title: "Qurvia Islamic Center",
+    desc: "Online Islamic Education & Grade 1–A-Level Academic Tuition Website",
+    href: "/portfolio/qurvia-islamic-center",
+    image: "/images/industries/Qurvia-islamiccenter.jpg",
+    alt: "Qurvia Islamic Center online Quran classes",
+    position: "center",
+  },
 ];
 
 export const processSteps = [

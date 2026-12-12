@@ -248,20 +248,18 @@ export default function EducationContent() {
               </div>
               <h2 className="lt-h2">Real Education Work Built by DEVTYX</h2>
             </div>
-            <div style={{ display: "grid", justifyContent: "center" }}>
+            <div
+              className="lt-portfolio-grid"
+              style={{ display: "grid", gap: "1.5rem", gridTemplateColumns: "repeat(3, minmax(0, 1fr))" }}
+            >
               {portfolioProjects.map((project) => (
-                <Link
-                  key={project.href}
-                  href={project.href}
-                  className="lt-card"
-                  style={{ width: "min(100%, 560px)" }}
-                >
+                <Link key={project.href} href={project.href} className="lt-card">
                   <div className="lt-card-img lt-card-img-wide">
                     <Image
                       src={project.image}
                       alt={project.alt}
                       fill
-                      sizes="(max-width: 639px) 100vw, 560px"
+                      sizes="(max-width: 639px) 100vw, 33vw"
                       className="object-cover"
                       style={{ objectPosition: project.position }}
                       unoptimized={!isOptimizableImageSrc(project.image)}
