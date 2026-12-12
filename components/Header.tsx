@@ -32,7 +32,7 @@ const serviceLinks: ServiceNavItem[] = [
       { label: "React Development", href: "/outsource-react-development" },
       { label: "Custom LMS Development", href: "/custom-lms-development" },
       { label: "CRM Software Development", href: "/crm-software-development" },
-      { label: "Crowdfunding Website Development", href: "/crowdfunding-website-development" },
+      { label: "Crowdfunding Website", href: "/crowdfunding-website-development" },
     ],
   },
   {
