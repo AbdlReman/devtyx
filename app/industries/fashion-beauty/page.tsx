@@ -1,16 +1,33 @@
 import type { Metadata } from "next";
-import IndustryLanding from "@/components/industries/hub/IndustryLanding";
-import { coreIndustries } from "@/components/industries/hub/data/industries-hub-data";
+import FashionContent from "@/components/industries/fashion/FashionContent";
+import { faqItems } from "@/components/industries/fashion/data/fashion-data";
 import JsonLd from "@/components/seo/JsonLd";
-import { breadcrumbJsonLd, buildMetadata } from "@/lib/seo";
+import {
+  BUSINESS_EMAIL,
+  BUSINESS_PHONE,
+  SITE_NAME,
+  SITE_URL,
+  breadcrumbJsonLd,
+  buildMetadata,
+  faqJsonLd,
+} from "@/lib/seo";
 
-const industry = coreIndustries.find((item) => item.href === "/industries/fashion-beauty")!;
+const ogImage = "/images/industries/ecommerce/clean-portfolio-showcase-image-2.jpg";
 
 export const metadata: Metadata = buildMetadata({
-  title: industry.seoTitle,
-  description: industry.seoDescription,
-  path: industry.href,
-  image: industry.image,
+  title: "Fashion & Beauty Website Development Services | Shopify & Custom Stores | DEVTYX",
+  description:
+    "High-converting Shopify stores, custom eCommerce websites, and salon booking platforms for fashion, apparel, skincare, and beauty brands. Built for speed by DEVTYX.",
+  path: "/industries/fashion-beauty",
+  image: ogImage,
+  keywords: [
+    "fashion website development",
+    "beauty ecommerce",
+    "Shopify store development",
+    "apparel website",
+    "salon booking website",
+    "skincare store",
+  ],
 });
 
 export default function FashionIndustryPage() {
@@ -20,10 +37,32 @@ export default function FashionIndustryPage() {
         data={breadcrumbJsonLd([
           { name: "Home", path: "/" },
           { name: "Industries", path: "/industries" },
-          { name: industry.title, path: industry.href },
+          { name: "Fashion & Beauty Website Development", path: "/industries/fashion-beauty" },
         ])}
       />
-      <IndustryLanding industry={industry} />
+      <JsonLd
+        data={{
+          "@context": "https://schema.org",
+          "@type": "Service",
+          name: "Fashion & Beauty Website Development",
+          description:
+            "High-converting Shopify stores, custom eCommerce websites, and salon booking platforms for fashion, apparel, skincare, and beauty brands.",
+          url: `${SITE_URL}/industries/fashion-beauty`,
+          image: `${SITE_URL}${ogImage}`,
+          provider: {
+            "@type": "Organization",
+            name: SITE_NAME,
+            url: SITE_URL,
+            foundingDate: "2021",
+            email: BUSINESS_EMAIL,
+            telephone: BUSINESS_PHONE,
+          },
+          areaServed: "Worldwide",
+          serviceType: "Fashion and Beauty Website Development",
+        }}
+      />
+      <JsonLd data={faqJsonLd(faqItems)} />
+      <FashionContent />
     </>
   );
 }

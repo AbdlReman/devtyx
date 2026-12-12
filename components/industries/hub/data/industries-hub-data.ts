@@ -62,7 +62,6 @@ export const coreIndustries: IndustryCard[] = [
       { title: "Al Haram Store", href: "/portfolio/al-haram-store" },
       { title: "IFI Lifestyle", href: "/portfolio/ifi-lifestyle" },
       { title: "Branded Thrift", href: "/portfolio/branded-thrift" },
-      { title: "Moda Fashion Hub", href: "/portfolio/moda-fashion-hub" },
     ],
     cta: "Explore eCommerce Solutions →",
   },
@@ -103,17 +102,17 @@ export const coreIndustries: IndustryCard[] = [
   {
     title: "Fashion & Beauty",
     href: "/industries/fashion-beauty",
-    seoTitle: "Fashion & Beauty Website Development | Stores & Lookbooks | DEVTYX",
+    seoTitle: "Fashion & Beauty Website Development Services | Shopify & Custom Stores | DEVTYX",
     seoDescription:
-      "DEVTYX designs visual-first fashion stores, lookbooks, and salon booking platforms that showcase collections and convert mobile shoppers.",
+      "High-converting Shopify stores, custom eCommerce websites, and salon booking platforms for fashion, apparel, skincare, and beauty brands. Built for speed by DEVTYX.",
     description:
       "Visual-first online stores, lookbooks, and salon/booking platforms designed to showcase collections and convert mobile shoppers.",
     image: "/images/industries/ecommerce/clean-portfolio-showcase-image-2.jpg",
     imageAlt: "Branded Thrift fashion resale store on desktop and mobile",
     imagePosition: "center",
     featured: [
-      { title: "Moda Fashion Hub", href: "/portfolio/moda-fashion-hub" },
       { title: "Branded Thrift", href: "/portfolio/branded-thrift" },
+      { title: "IFI Lifestyle", href: "/portfolio/ifi-lifestyle" },
     ],
     cta: "Explore Fashion & Beauty Solutions →",
   },
