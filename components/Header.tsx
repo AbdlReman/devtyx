@@ -62,7 +62,7 @@ const serviceLinks: ServiceNavItem[] = [
       { label: "Salon App", href: "/salon-app-development" },
       { label: "Mobile App Consultation", href: "/mobile-app-consultation" },
       { label: "App for Startups", href: "/app-development-for-startups" },
-      { label: "Outsource React Native", href: "/outsource-react-native-development" },
+      { label: "React Native Development", href: "/outsource-react-native-development" },
     ],
   },
   { label: "Data & AI", href: "/services/data-ai" },
