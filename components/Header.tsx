@@ -55,13 +55,19 @@ const serviceLinks: ServiceNavItem[] = [
   { label: "Digital Strategy & Product Consulting", href: "/services/digital-strategy-consulting" },
 ];
 
+const industryLinks: { label: string; href: string }[] = [
+  { label: "eCommerce", href: "/industries/ecommerce" },
+];
+
 export default function Header() {
   const [menuOpen, setMenuOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
   const [hovered, setHovered] = useState(false);
   const [servicesOpen, setServicesOpen] = useState(false);
   const [servicesSubOpen, setServicesSubOpen] = useState<string | null>(null);
+  const [industriesOpen, setIndustriesOpen] = useState(false);
   const [mobileServicesOpen, setMobileServicesOpen] = useState(false);
+  const [mobileIndustriesOpen, setMobileIndustriesOpen] = useState(false);
   const [mobileSubOpen, setMobileSubOpen] = useState<string | null>(null);
   const { data: session } = useSession();
 
@@ -152,6 +158,37 @@ export default function Header() {
                     <Link href="/services" className="brelyx-mobile-nav-subrow brelyx-mobile-nav-services-all" onClick={() => setMenuOpen(false)}>
                       All Services →
                     </Link>
+                  </div>
+                )}
+              </div>
+
+              <div className="brelyx-mobile-nav-item">
+                <button
+                  type="button"
+                  className="brelyx-mobile-nav-row brelyx-mobile-nav-row-toggle"
+                  onClick={() => setMobileIndustriesOpen((open) => !open)}
+                  aria-expanded={mobileIndustriesOpen}
+                >
+                  Industries
+                  <svg
+                    width="14"
+                    height="14"
+                    fill="none"
+                    viewBox="0 0 24 24"
+                    style={{ transform: mobileIndustriesOpen ? "rotate(180deg)" : "none", transition: "transform 0.2s", flexShrink: 0 }}
+                  >
+                    <path d="M6 9l6 6 6-6" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
+                  </svg>
+                </button>
+                {mobileIndustriesOpen && (
+                  <div className="brelyx-mobile-nav-submenu">
+                    {industryLinks.map((item) => (
+                      <div key={item.href} className="brelyx-mobile-nav-subgroup">
+                        <Link href={item.href} className="brelyx-mobile-nav-subrow" onClick={() => setMenuOpen(false)}>
+                          {item.label}
+                        </Link>
+                      </div>
+                    ))}
                   </div>
                 )}
               </div>
@@ -258,6 +295,33 @@ export default function Header() {
                   <Link href="/services" className="brelyx-nav-dropdown-item brelyx-nav-dropdown-item-all">
                     All Services →
                   </Link>
+                </div>
+              )}
+            </div>
+            <div
+              className="brelyx-nav-dropdown"
+              onMouseEnter={() => setIndustriesOpen(true)}
+              onMouseLeave={() => setIndustriesOpen(false)}
+            >
+              <button
+                type="button"
+                className="brelyx-nav-link brelyx-nav-link-dropdown"
+                style={{ background: "none", border: "none", cursor: "pointer", font: "inherit" }}
+                aria-expanded={industriesOpen}
+                aria-haspopup="true"
+              >
+                Industries
+                <svg width="11" height="11" fill="none" viewBox="0 0 24 24">
+                  <path d="M6 9l6 6 6-6" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" />
+                </svg>
+              </button>
+              {industriesOpen && (
+                <div className="brelyx-nav-dropdown-menu">
+                  {industryLinks.map((item) => (
+                    <Link key={item.href} href={item.href} className="brelyx-nav-dropdown-item">
+                      {item.label}
+                    </Link>
+                  ))}
                 </div>
               )}
             </div>
