@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { pageSpeedScores, trustStats } from "../data/ecommerce-data";
+import { trustStats } from "../data/ecommerce-data";
 
 const proofPoints = ["Shopify & Shopify Plus", "Custom Next.js stores", "Migrations", "B2B & marketplaces"];
 
@@ -133,54 +133,21 @@ export default function EcommerceHeroSection() {
 
           <div
             style={{
-              borderRadius: "1.5rem",
-              border: "1px solid rgba(255,255,255,0.12)",
-              background: "rgba(255,255,255,0.05)",
-              backdropFilter: "blur(10px)",
-              padding: "1.5rem",
+              borderRadius: "1.35rem",
+              overflow: "hidden",
+              border: "1px solid rgba(255,255,255,0.14)",
+              boxShadow: "0 24px 60px rgba(0,0,0,0.28)",
+              background: "#eef2fb",
             }}
           >
-            <p
-              style={{
-                margin: "0 0 0.35rem",
-                fontSize: "0.72rem",
-                fontWeight: 700,
-                letterSpacing: "0.08em",
-                textTransform: "uppercase",
-                color: "#93E2F9",
-              }}
-            >
-              Mobile PageSpeed
-            </p>
-            <p style={{ margin: "0 0 1.25rem", fontSize: "0.9rem", color: "rgba(255,255,255,0.72)", lineHeight: 1.6 }}>
-              Measured on devtyx.com — the same speed and SEO standard we build stores to.
-            </p>
-            <div
-              style={{
-                display: "grid",
-                gridTemplateColumns: "1fr 1fr",
-                gap: "0.75rem",
-              }}
-            >
-              {pageSpeedScores.map((item) => (
-                <div
-                  key={item.label}
-                  style={{
-                    borderRadius: "1rem",
-                    background: "rgba(8,6,28,0.45)",
-                    border: "1px solid rgba(255,255,255,0.08)",
-                    padding: "1rem 0.9rem",
-                  }}
-                >
-                  <div style={{ fontSize: "1.55rem", fontWeight: 800, color: "#ffffff", letterSpacing: "-0.03em" }}>
-                    {item.score}
-                  </div>
-                  <div style={{ fontSize: "0.75rem", color: "rgba(255,255,255,0.62)", marginTop: "0.2rem" }}>
-                    {item.label}
-                  </div>
-                </div>
-              ))}
-            </div>
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img
+              src="/images/industries/ecommerce/professional-hero-image-1%20(1).jpg"
+              alt="Desktop and mobile eCommerce storefront showing a product page and image gallery"
+              width={1400}
+              height={788}
+              style={{ width: "100%", height: "auto", display: "block" }}
+            />
           </div>
         </div>
       </div>

@@ -5,13 +5,6 @@ export const trustStats = [
   { num: "98%", label: "Client satisfaction" },
 ];
 
-export const pageSpeedScores = [
-  { score: "100", label: "Performance" },
-  { score: "100", label: "SEO" },
-  { score: "100", label: "Best Practices" },
-  { score: "2/2", label: "Agentic Browsing" },
-];
-
 export const storeModels = [
   {
     title: "Shopify & Shopify Plus Stores",
@@ -66,38 +59,34 @@ export const performancePillars = [
   },
 ];
 
+export const featuredProject = {
+  title: "Al Haram Store",
+  label: "Featured store",
+  desc: "Modern online storefront built for clean product discovery and smooth checkout.",
+  href: "/portfolio/al-haram-store",
+  image: "/images/industries/ecommerce/clean-portfolio-style-image-featuring-2.jpg",
+  alt: "Al Haram Store on laptop, tablet, and phone",
+};
+
 export const portfolioProjects = [
   {
-    title: "Al Haram Store",
-    desc: "Modern online storefront built for clean product discovery and smooth checkout.",
-    href: "/portfolio/al-haram-store",
-    image:
-      "https://res.cloudinary.com/ldl4gf70/image/upload/v1790243285/ez-process-solution/pevz4omfrsgenggucyvi.jpg",
-    alt: "Al Haram Store online storefront built by DEVTYX",
+    title: "Branded Thrift",
+    label: "Fashion resale",
+    desc: "Fast, curated fashion resale store with intuitive browsing and filtering.",
+    href: "/portfolio/branded-thrift",
+    image: "/images/industries/ecommerce/clean-portfolio-showcase-image-2.jpg",
+    alt: "Branded Thrift fashion resale store on desktop, tablet, and mobile",
+    fit: "contain" as const,
   },
   {
     title: "IFI Lifestyle",
+    label: "Lifestyle commerce",
     desc: "Lifestyle eCommerce experience focused on visual merchandising and mobile usability.",
     href: "/portfolio/ifi-lifestyle",
     image:
       "https://res.cloudinary.com/ldl4gf70/image/upload/v1790242913/ez-process-solution/ingyummexrzvh93bkgdb.jpg",
     alt: "IFI Lifestyle eCommerce experience built by DEVTYX",
-  },
-  {
-    title: "Branded Thrift",
-    desc: "Fast, curated fashion resale store with intuitive browsing and filtering.",
-    href: "/portfolio/branded-thrift",
-    image:
-      "https://res.cloudinary.com/ldl4gf70/image/upload/v1790243205/ez-process-solution/jzocdzoswrnzrmopvibw.jpg",
-    alt: "Branded Thrift fashion resale store built by DEVTYX",
-  },
-  {
-    title: "Moda Fashion Hub",
-    desc: "Apparel and fashion eCommerce platform designed for high-intent shoppers.",
-    href: "/portfolio/moda-fashion-hub",
-    image:
-      "https://res.cloudinary.com/ldl4gf70/image/upload/v1790243391/ez-process-solution/fdf1qxg3508myzojm3e6.jpg",
-    alt: "Moda Fashion Hub apparel store built by DEVTYX",
+    fit: "cover" as const,
   },
 ];
 
