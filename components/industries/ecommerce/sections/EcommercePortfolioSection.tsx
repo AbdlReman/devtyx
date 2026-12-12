@@ -76,18 +76,22 @@ export default function EcommercePortfolioSection() {
           style={{
             display: "grid",
             gap: "1.5rem",
-            gridTemplateColumns: "repeat(2, minmax(0, 1fr))",
+            gridTemplateColumns: "repeat(3, minmax(0, 1fr))",
             marginBottom: "2.5rem",
           }}
         >
-          {portfolioProjects.map((item) => (
-            <Link
-              key={item.title}
-              href={item.href}
-              className="lt-why-card"
-              style={{ padding: 0, overflow: "hidden", textDecoration: "none", color: "inherit", display: "flex", flexDirection: "column" }}
-            >
-              <div style={{ background: "#F4F6FB", height: "280px" }}>
+          {portfolioProjects.map((item) => {
+            const cardStyle = {
+              padding: 0,
+              overflow: "hidden",
+              textDecoration: "none",
+              color: "inherit",
+              display: "flex",
+              flexDirection: "column",
+            } as const;
+            const card = (
+              <>
+              <div style={{ background: "#F4F6FB", height: "220px" }}>
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img
                   src={item.image}
@@ -130,11 +134,29 @@ export default function EcommercePortfolioSection() {
                     color: "#6C4CFF",
                   }}
                 >
-                  View project →
+                  {item.external ? "Visit store →" : "View project →"}
                 </span>
               </div>
-            </Link>
-          ))}
+            </>
+            );
+
+            return item.external ? (
+              <a
+                key={item.title}
+                href={item.href}
+                className="lt-why-card"
+                style={cardStyle}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                {card}
+              </a>
+            ) : (
+              <Link key={item.title} href={item.href} className="lt-why-card" style={cardStyle}>
+                {card}
+              </Link>
+            );
+          })}
         </div>
 
         <div style={{ textAlign: "center" }}>

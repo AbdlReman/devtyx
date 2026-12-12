@@ -77,6 +77,7 @@ export const portfolioProjects = [
     image: "/images/industries/ecommerce/clean-portfolio-showcase-image-2.jpg",
     alt: "Branded Thrift fashion resale store on desktop, tablet, and mobile",
     fit: "contain" as const,
+    external: false,
   },
   {
     title: "IFI Lifestyle",
@@ -87,6 +88,17 @@ export const portfolioProjects = [
       "https://res.cloudinary.com/ldl4gf70/image/upload/v1790242913/ez-process-solution/ingyummexrzvh93bkgdb.jpg",
     alt: "IFI Lifestyle eCommerce experience built by DEVTYX",
     fit: "cover" as const,
+    external: false,
+  },
+  {
+    title: "Value Surgical",
+    label: "B2B catalogue",
+    desc: "Surgical instrument catalogue built for product browsing and quote requests.",
+    href: "https://valuesurgical.vercel.app/",
+    image: "/images/industries/valuesurgical.jpg",
+    alt: "Value Surgical catalogue on a laptop and phone",
+    fit: "contain" as const,
+    external: true,
   },
 ];
 

@@ -13,10 +13,16 @@ const navLinks: [string, string][] = [
   ["Contact", "/contact"],
 ];
 
+type ServiceNavLink = {
+  label: string;
+  href: string;
+  children?: { label: string; href: string }[];
+};
+
 type ServiceNavItem = {
   label: string;
   href: string;
-  subItems?: { label: string; href: string }[];
+  subItems?: ServiceNavLink[];
 };
 
 // Hardcoded on purpose — the services dropdown should not depend on the
@@ -28,7 +34,16 @@ const serviceLinks: ServiceNavItem[] = [
     href: "/services/web-custom-software",
     subItems: [
       { label: "Software Development Partner", href: "/software-development-partner" },
-      { label: "Custom Web Development", href: "/custom-web-development-services" },
+      {
+        label: "Custom Web Development",
+        href: "/custom-web-development-services",
+        children: [
+          {
+            label: "Custom E-Commerce Development",
+            href: "/custom-ecommerce-website-development-services",
+          },
+        ],
+      },
       { label: "React Development", href: "/outsource-react-development" },
       { label: "Custom LMS Development", href: "/custom-lms-development" },
       { label: "CRM Software Development", href: "/crm-software-development" },
@@ -145,9 +160,21 @@ export default function Header() {
                           {mobileSubOpen === item.href && (
                             <div className="brelyx-mobile-nav-subitems">
                               {item.subItems.map((sub) => (
-                                <Link key={sub.href} href={sub.href} className="brelyx-mobile-nav-subitem" onClick={() => setMenuOpen(false)}>
-                                  {sub.label}
-                                </Link>
+                                <div key={sub.href}>
+                                  <Link href={sub.href} className="brelyx-mobile-nav-subitem" onClick={() => setMenuOpen(false)}>
+                                    {sub.label}
+                                  </Link>
+                                  {sub.children?.map((child) => (
+                                    <Link
+                                      key={child.href}
+                                      href={child.href}
+                                      className="brelyx-mobile-nav-subitem brelyx-mobile-nav-subitem-nested"
+                                      onClick={() => setMenuOpen(false)}
+                                    >
+                                      {child.label}
+                                    </Link>
+                                  ))}
+                                </div>
                               ))}
                             </div>
                           )}
@@ -287,9 +314,20 @@ export default function Header() {
                         {servicesSubOpen === item.href && (
                           <div className="brelyx-nav-dropdown-submenu">
                             {item.subItems.map((sub) => (
-                              <Link key={sub.href} href={sub.href} className="brelyx-nav-dropdown-item">
-                                {sub.label}
-                              </Link>
+                              <div key={sub.href}>
+                                <Link href={sub.href} className="brelyx-nav-dropdown-item">
+                                  {sub.label}
+                                </Link>
+                                {sub.children?.map((child) => (
+                                  <Link
+                                    key={child.href}
+                                    href={child.href}
+                                    className="brelyx-nav-dropdown-item brelyx-nav-dropdown-nested"
+                                  >
+                                    {child.label}
+                                  </Link>
+                                ))}
+                              </div>
                             ))}
                           </div>
                         )}

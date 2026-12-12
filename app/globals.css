@@ -1762,6 +1762,18 @@ body {
   justify-content: space-between;
   gap: 0.5rem;
 }
+.brelyx-nav-dropdown-nested {
+  margin-left: 0.45rem;
+  padding-left: 0.85rem;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #6B7280;
+  border-left: 2px solid #E5E7EB;
+  border-radius: 0 0.55rem 0.55rem 0;
+}
+.brelyx-nav-dropdown-nested:hover { color: #6C4CFF; }
+.brelyx-mobile-nav-subitem-nested { padding-left: 2.6rem !important; }
+
 .brelyx-nav-dropdown-submenu {
   position: absolute;
   left: 100%;
