@@ -37,6 +37,7 @@ export default function EcommerceIndustryPage() {
       <JsonLd
         data={breadcrumbJsonLd([
           { name: "Home", path: "/" },
+          { name: "Industries", path: "/industries" },
           { name: "eCommerce Website Development", path: "/industries/ecommerce" },
         ])}
       />

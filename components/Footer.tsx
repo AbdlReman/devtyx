@@ -89,6 +89,7 @@ export default function Footer() {
                 ["Reviews", "/reviews"],
                 ["Blog", "/blog"],
                 ["Portfolio", "/portfolio"],
+                ["Industries", "/industries"],
                 ["Contact", "/contact"],
                 ["Privacy Policy", "/privacy-policy"],
               ] as [string, string][]).map(([label, href]) => (

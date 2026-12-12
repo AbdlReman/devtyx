@@ -57,6 +57,11 @@ const serviceLinks: ServiceNavItem[] = [
 
 const industryLinks: { label: string; href: string }[] = [
   { label: "eCommerce", href: "/industries/ecommerce" },
+  { label: "Construction", href: "/industries/construction" },
+  { label: "Healthcare", href: "/industries/healthcare-medical" },
+  { label: "Fashion & Beauty", href: "/industries/fashion-beauty" },
+  { label: "Real Estate", href: "/industries/real-estate" },
+  { label: "Education", href: "/industries/education" },
 ];
 
 export default function Header() {
@@ -189,6 +194,9 @@ export default function Header() {
                         </Link>
                       </div>
                     ))}
+                    <Link href="/industries" className="brelyx-mobile-nav-subrow brelyx-mobile-nav-services-all" onClick={() => setMenuOpen(false)}>
+                      All Industries →
+                    </Link>
                   </div>
                 )}
               </div>
@@ -303,18 +311,12 @@ export default function Header() {
               onMouseEnter={() => setIndustriesOpen(true)}
               onMouseLeave={() => setIndustriesOpen(false)}
             >
-              <button
-                type="button"
-                className="brelyx-nav-link brelyx-nav-link-dropdown"
-                style={{ background: "none", border: "none", cursor: "pointer", font: "inherit" }}
-                aria-expanded={industriesOpen}
-                aria-haspopup="true"
-              >
+              <Link href="/industries" className="brelyx-nav-link brelyx-nav-link-dropdown">
                 Industries
                 <svg width="11" height="11" fill="none" viewBox="0 0 24 24">
                   <path d="M6 9l6 6 6-6" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" />
                 </svg>
-              </button>
+              </Link>
               {industriesOpen && (
                 <div className="brelyx-nav-dropdown-menu">
                   {industryLinks.map((item) => (
@@ -322,6 +324,9 @@ export default function Header() {
                       {item.label}
                     </Link>
                   ))}
+                  <Link href="/industries" className="brelyx-nav-dropdown-item brelyx-nav-dropdown-item-all">
+                    All Industries →
+                  </Link>
                 </div>
               )}
             </div>
