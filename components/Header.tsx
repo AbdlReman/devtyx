@@ -33,7 +33,6 @@ const serviceLinks: ServiceNavItem[] = [
     label: "Web & Custom Software",
     href: "/services/web-custom-software",
     subItems: [
-      { label: "Software Development Partner", href: "/software-development-partner" },
       {
         label: "Custom Web Development",
         href: "/custom-web-development-services",
@@ -42,10 +41,11 @@ const serviceLinks: ServiceNavItem[] = [
             label: "Custom E-Commerce Development",
             href: "/custom-ecommerce-website-development-services",
           },
+          { label: "Custom LMS Development", href: "/custom-lms-development" },
         ],
       },
+      { label: "Software Development Partner", href: "/software-development-partner" },
       { label: "React Development", href: "/outsource-react-development" },
-      { label: "Custom LMS Development", href: "/custom-lms-development" },
       { label: "CRM Software Development", href: "/crm-software-development" },
       { label: "Crowdfunding Website", href: "/crowdfunding-website-development" },
     ],
@@ -89,6 +89,8 @@ export default function Header() {
   const [mobileServicesOpen, setMobileServicesOpen] = useState(false);
   const [mobileIndustriesOpen, setMobileIndustriesOpen] = useState(false);
   const [mobileSubOpen, setMobileSubOpen] = useState<string | null>(null);
+  const [nestedOpen, setNestedOpen] = useState<string | null>(null);
+  const [mobileNestedOpen, setMobileNestedOpen] = useState<string | null>(null);
   const { data: session } = useSession();
 
   useEffect(() => {
@@ -161,19 +163,46 @@ export default function Header() {
                             <div className="brelyx-mobile-nav-subitems">
                               {item.subItems.map((sub) => (
                                 <div key={sub.href}>
-                                  <Link href={sub.href} className="brelyx-mobile-nav-subitem" onClick={() => setMenuOpen(false)}>
-                                    {sub.label}
-                                  </Link>
-                                  {sub.children?.map((child) => (
-                                    <Link
-                                      key={child.href}
-                                      href={child.href}
-                                      className="brelyx-mobile-nav-subitem brelyx-mobile-nav-subitem-nested"
-                                      onClick={() => setMenuOpen(false)}
-                                    >
-                                      {child.label}
+                                  <div className="brelyx-mobile-nav-nestrow">
+                                    <Link href={sub.href} className="brelyx-mobile-nav-subitem" onClick={() => setMenuOpen(false)}>
+                                      {sub.label}
                                     </Link>
-                                  ))}
+                                    {sub.children && sub.children.length > 0 && (
+                                      <button
+                                        type="button"
+                                        className="brelyx-mobile-nav-arrow"
+                                        aria-expanded={mobileNestedOpen === sub.href}
+                                        aria-label={`${mobileNestedOpen === sub.href ? "Close" : "Open"} ${sub.label}`}
+                                        onClick={() =>
+                                          setMobileNestedOpen((open) => (open === sub.href ? null : sub.href))
+                                        }
+                                      >
+                                        <svg
+                                          width="12"
+                                          height="12"
+                                          fill="none"
+                                          viewBox="0 0 24 24"
+                                          style={{
+                                            transform: mobileNestedOpen === sub.href ? "rotate(90deg)" : "none",
+                                            transition: "transform 0.2s",
+                                          }}
+                                        >
+                                          <path d="M9 6l6 6-6 6" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" />
+                                        </svg>
+                                      </button>
+                                    )}
+                                  </div>
+                                  {sub.children && mobileNestedOpen === sub.href &&
+                                    sub.children.map((child) => (
+                                      <Link
+                                        key={child.href}
+                                        href={child.href}
+                                        className="brelyx-mobile-nav-subitem brelyx-mobile-nav-subitem-nested"
+                                        onClick={() => setMenuOpen(false)}
+                                      >
+                                        {child.label}
+                                      </Link>
+                                    ))}
                                 </div>
                               ))}
                             </div>
@@ -287,6 +316,7 @@ export default function Header() {
               onMouseLeave={() => {
                 setServicesOpen(false);
                 setServicesSubOpen(null);
+                setNestedOpen(null);
               }}
             >
               <Link href="/services" className="brelyx-nav-link brelyx-nav-link-dropdown">
@@ -315,18 +345,45 @@ export default function Header() {
                           <div className="brelyx-nav-dropdown-submenu">
                             {item.subItems.map((sub) => (
                               <div key={sub.href}>
-                                <Link href={sub.href} className="brelyx-nav-dropdown-item">
-                                  {sub.label}
-                                </Link>
-                                {sub.children?.map((child) => (
-                                  <Link
-                                    key={child.href}
-                                    href={child.href}
-                                    className="brelyx-nav-dropdown-item brelyx-nav-dropdown-nested"
-                                  >
-                                    {child.label}
+                                <div className="brelyx-nav-dropdown-nestrow">
+                                  <Link href={sub.href} className="brelyx-nav-dropdown-item">
+                                    {sub.label}
                                   </Link>
-                                ))}
+                                  {sub.children && sub.children.length > 0 && (
+                                    <button
+                                      type="button"
+                                      className="brelyx-nav-dropdown-arrow"
+                                      aria-expanded={nestedOpen === sub.href}
+                                      aria-label={`${nestedOpen === sub.href ? "Close" : "Open"} ${sub.label}`}
+                                      onClick={() =>
+                                        setNestedOpen((open) => (open === sub.href ? null : sub.href))
+                                      }
+                                    >
+                                      <svg
+                                        width="11"
+                                        height="11"
+                                        fill="none"
+                                        viewBox="0 0 24 24"
+                                        style={{
+                                          transform: nestedOpen === sub.href ? "rotate(90deg)" : "none",
+                                          transition: "transform 0.2s",
+                                        }}
+                                      >
+                                        <path d="M9 6l6 6-6 6" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" />
+                                      </svg>
+                                    </button>
+                                  )}
+                                </div>
+                                {sub.children && nestedOpen === sub.href &&
+                                  sub.children.map((child) => (
+                                    <Link
+                                      key={child.href}
+                                      href={child.href}
+                                      className="brelyx-nav-dropdown-item brelyx-nav-dropdown-nested"
+                                    >
+                                      {child.label}
+                                    </Link>
+                                  ))}
                               </div>
                             ))}
                           </div>
