@@ -136,9 +136,9 @@ export const coreIndustries: IndustryCard[] = [
   {
     title: "Education & eLearning",
     href: "/industries/education",
-    seoTitle: "Education & eLearning Development | LMS & Course Portals | DEVTYX",
+    seoTitle: "Education & eLearning Website Development Services | Custom LMS & Portals | DEVTYX",
     seoDescription:
-      "DEVTYX builds custom LMS platforms, course portals, and institutional websites for smooth enrollment and engaging online learning.",
+      "Fast, accessible websites, custom LMS platforms, and enrollment portals for schools, training institutes, and EdTech companies. Built for SEO and growth by DEVTYX.",
     description:
       "Custom LMS platforms, course portals, and institutional websites designed for smooth student enrollment and engaging online learning.",
     image:
