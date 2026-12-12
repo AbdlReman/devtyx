@@ -86,9 +86,9 @@ export const coreIndustries: IndustryCard[] = [
   {
     title: "Healthcare & Medical",
     href: "/industries/healthcare-medical",
-    seoTitle: "Healthcare Website Development | Clinics & Medical Portals | DEVTYX",
+    seoTitle: "Healthcare & Medical Website Development Services | Clinic & Surgical SEO | DEVTYX",
     seoDescription:
-      "DEVTYX builds patient-friendly clinic websites, medical equipment portals, and booking experiences for clarity, accessibility, and search visibility.",
+      "Fast, accessible websites and custom digital platforms for clinics, surgeons, and medical suppliers. Build patient trust and grow bookings with DEVTYX.",
     description:
       "Patient-friendly clinic websites, medical equipment portals, and online booking experiences built for clarity, accessibility, and search visibility.",
     image: "/images/industries/valuesurgical.jpg",
