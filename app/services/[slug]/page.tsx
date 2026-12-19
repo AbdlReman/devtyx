@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 import ServiceDetailContent from "@/components/services/ServiceDetailContent";
 import { getAllServices, getServiceBySlug } from "@/lib/data/services";
 import { getPackagesByServiceSlug } from "@/lib/data/packages";
-import { breadcrumbJsonLd, buildMetadata, serviceJsonLd } from "@/lib/seo";
+import { breadcrumbJsonLd, buildMetadata, faqJsonLd, serviceJsonLd } from "@/lib/seo";
 import JsonLd from "@/components/seo/JsonLd";
 
 export function generateStaticParams() {
@@ -19,11 +19,21 @@ export async function generateMetadata({
   const service = getServiceBySlug(slug);
   if (!service) return {};
   return buildMetadata({
-    title: service.title,
-    description: service.description,
+    title: service.seoTitle ?? service.title,
+    description: service.seoDescription ?? service.description,
     path: `/services/${service.slug}`,
     image: service.image,
-    keywords: [service.category, service.title],
+    keywords:
+      service.slug === "web-design-services"
+        ? [
+            "web design services",
+            "custom web design",
+            "WordPress website design",
+            "Shopify website design",
+            "Wix website design",
+            service.title,
+          ]
+        : [service.category, service.title],
   });
 }
 
@@ -45,6 +55,7 @@ export default async function ServiceDetailPage({
     <>
       <JsonLd data={breadcrumbJsonLd(breadcrumbItems)} />
       <JsonLd data={serviceJsonLd(service)} />
+      {(service.faqs?.length ?? 0) > 0 && <JsonLd data={faqJsonLd(service.faqs!)} />}
       <ServiceDetailContent service={service} packages={packages} breadcrumbItems={breadcrumbItems} />
     </>
   );

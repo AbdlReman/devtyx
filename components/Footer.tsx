@@ -69,6 +69,7 @@ export default function Footer() {
             <ul className="footer-list">
               {([
                 ["Web & Custom Software", "/services/web-custom-software"],
+                ["Web Design Services", "/services/web-design-services"],
                 ["Mobile & Experience", "/services/mobile-experience"],
                 ["Data & AI", "/services/data-ai"],
                 ["Cloud, DevOps & Security", "/services/cloud-devops-security"],

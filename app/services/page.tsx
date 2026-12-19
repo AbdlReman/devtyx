@@ -69,7 +69,7 @@ export default function ServicesPage() {
             <div className="hero-p-badge">● Our Services</div>
             <h1 className="hero-p-h1">Transform Your Business</h1>
             <p className="hero-p-sub">
-              From product strategy to production deployment — six core practices,
+              From product strategy to production deployment — seven core practices,
               one team, end-to-end accountability.
             </p>
             <Link href="/contact" className="hero-p-btn">Start a Project →</Link>
@@ -83,7 +83,7 @@ export default function ServicesPage() {
               <div style={{ display: "flex", justifyContent: "center" }}>
                 <div className="lt-kicker">What We Do</div>
               </div>
-              <h2 className="lt-h2">Six core practices, one team.</h2>
+              <h2 className="lt-h2">Seven core practices, one team.</h2>
               <p className="lt-lead">
                 We don&apos;t just write code — we engineer outcomes across every layer of your digital product.
               </p>

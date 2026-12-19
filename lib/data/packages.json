@@ -406,5 +406,62 @@
       "Ongoing strategic consulting"
     ],
     "highlight": false
+  },
+  {
+    "id": "web-design-services-starter",
+    "serviceSlug": "web-design-services",
+    "serviceTitle": "Web Design Services",
+    "name": "Starter",
+    "price": "$300 – $600",
+    "deliveryTime": "7–10 Days",
+    "description": "A clean, modern website for startups, small businesses, and personal brands ready to launch online fast.",
+    "features": [
+      "Up to 5 responsive pages (WordPress, Wix, Webflow, or custom HTML/React)",
+      "Custom brand-aligned UI design",
+      "Mobile & tablet optimization",
+      "Basic on-page SEO & speed optimization",
+      "Contact form & social media integration",
+      "Domain, hosting & SSL setup",
+      "Post-launch handover support"
+    ],
+    "highlight": false
+  },
+  {
+    "id": "web-design-services-professional",
+    "serviceSlug": "web-design-services",
+    "serviceTitle": "Web Design Services",
+    "name": "Professional",
+    "price": "$600 – $1,200",
+    "deliveryTime": "14–21 Days",
+    "description": "A full-featured, conversion-focused website or online store built for growing businesses that need performance and flexibility.",
+    "features": [
+      "Up to 12 custom pages or full Shopify / WooCommerce store",
+      "Custom Figma design + development (Next.js, React.js, PHP, WordPress, or Shopify)",
+      "Advanced on-page SEO, sitemap & Core Web Vitals optimization",
+      "Blog, booking system, or payment gateway integration",
+      "Google Analytics & Search Console setup",
+      "Speed, security & cross-browser testing",
+      "30 days post-launch support"
+    ],
+    "highlight": true
+  },
+  {
+    "id": "web-design-services-enterprise",
+    "serviceSlug": "web-design-services",
+    "serviceTitle": "Web Design Services",
+    "name": "Enterprise",
+    "price": "$1,200+",
+    "deliveryTime": "3–6 Weeks",
+    "description": "A scalable, custom-engineered web application or platform built for complex workflows, high traffic, and long-term growth.",
+    "features": [
+      "Custom full-stack development (Next.js, MERN Stack, React.js, TypeScript, or PHP)",
+      "Custom UI/UX design system & interactive prototype",
+      "Admin dashboards, user authentication, roles & database architecture",
+      "Custom APIs & third-party CRM/ERP integrations",
+      "Enterprise-grade security & cloud deployment",
+      "Full QA testing & performance optimization",
+      "Dedicated post-launch maintenance & scaling options"
+    ],
+    "highlight": false
   }
 ]

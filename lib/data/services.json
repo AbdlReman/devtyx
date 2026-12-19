@@ -196,5 +196,65 @@
       { "step": "04", "title": "Activate", "desc": "We embed with your team during early execution to ensure strategy translates into shipped outcomes." }
     ],
     "highlight": "Our strategic engagements have helped clients raise $40M+ in funding and reduce time-to-market by an average of 30%."
+  },
+  {
+    "id": "web-design-services",
+    "slug": "web-design-services",
+    "title": "Web Design Services",
+    "tagline": "Websites built to stand out. Engineered to convert.",
+    "category": "Design",
+    "description": "Custom web design and development services by DEVTYX. We build fast, conversion-focused websites on Next.js, React, MERN Stack, PHP, TypeScript, WordPress, Shopify, Wix, and more.",
+    "seoTitle": "Web Design Services | Custom Code, WordPress, Shopify & Wix | DEVTYX",
+    "seoDescription": "Custom web design and development services by DEVTYX. We build fast, conversion-focused websites on Next.js, React, MERN Stack, PHP, TypeScript, WordPress, Shopify, Wix, and more.",
+    "longDescription": "Whether you need a high-speed custom web application or a sleek, easy-to-manage business website, DEVTYX designs and builds websites tailored to your goals. From modern JavaScript frameworks like Next.js, React.js, and the MERN stack to PHP, TypeScript, WordPress, Shopify, Wix, and Webflow, we match your project with the right platform so your site looks sharp, loads fast, and turns visitors into customers.",
+    "image": "/images/industries/NODEPROPTECT.jpg",
+    "features": [
+      "Custom responsive web design for desktop, tablet, and mobile",
+      "Full-stack development in Next.js, React.js, MERN Stack, TypeScript, JavaScript, and PHP",
+      "CMS & e-commerce builds on WordPress, Shopify, Wix, Webflow, and Squarespace",
+      "SEO-friendly structure, clean code, and Core Web Vitals optimization",
+      "Website redesigns, migrations, and performance upgrades",
+      "Ongoing support, security setup, and post-launch training"
+    ],
+    "deliverables": [
+      "Mobile-responsive, cross-browser tested website",
+      "Custom UI design aligned with your brand identity",
+      "On-page SEO setup (meta tags, headings, sitemap, speed optimization)",
+      "Contact forms, lead capture, and third-party integrations",
+      "Full source code or admin access with handover guide"
+    ],
+    "tools": ["Next.js", "React.js", "MERN Stack", "TypeScript", "JavaScript", "PHP", "WordPress", "Shopify", "Wix", "Webflow", "Tailwind CSS", "Figma"],
+    "process": [
+      { "step": "01", "title": "Discover", "desc": "We align on your business goals, target audience, required features, and the right platform or tech stack for your budget and timeline." },
+      { "step": "02", "title": "Design", "desc": "We craft wireframes and modern, mobile-first UI layouts tailored to your brand, reviewed with you before a single line of code is written." },
+      { "step": "03", "title": "Build", "desc": "We develop your website with clean, responsive code—whether custom-built in Next.js, MERN, or PHP, or tailored on WordPress, Shopify, or Wix—with SEO and speed baked in." },
+      { "step": "04", "title": "Launch & Support", "desc": "We test across devices and browsers, connect your domain and analytics, launch smoothly, and hand over full control with documentation and support." }
+    ],
+    "highlight": "We match every project to the right platform — custom code, WordPress, Shopify, or Wix — so the site looks sharp, loads fast, and converts.",
+    "gallery": [
+      { "src": "/images/industries/NODEPROPTECT.jpg", "alt": "Node PropTech real-estate website designed for desktop and mobile", "title": "Real Estate Platform" },
+      { "src": "/images/industries/valuesurgical.jpg", "alt": "Value Surgical healthcare website shown on laptop and phone", "title": "Healthcare Store" },
+      { "src": "/images/industries/helping-hand-community.jpg", "alt": "Helping Hand community website with donation flow on desktop and mobile", "title": "Community Nonprofit" },
+      { "src": "/images/industries/clean-portfolio-showcase-performacaretechnical.jpg", "alt": "Performacare Technical multi-device website showcase", "title": "Hospitality Services" },
+      { "src": "/images/industries/alharamstore.png", "alt": "Al Haram Store e-commerce website design", "title": "E-Commerce Store" },
+      { "src": "/images/industries/buildvictoryconstruction.png", "alt": "Victory Builders construction company website design", "title": "Construction Company" },
+      { "src": "/images/industries/delbari.png", "alt": "Delbari wedding and matchmaking website design", "title": "Wedding Platform" },
+      { "src": "/images/industries/MYiDocUSA.jpg", "alt": "MYiDocUSA healthcare website design", "title": "Medical Practice" },
+      { "src": "/images/industries/Qurvia-islamiccenter.jpg", "alt": "Qurvia Islamic Center education website design", "title": "Education Center" }
+    ],
+    "platformsIntro": "We don't force every business onto one template. We build whatever type of website your business needs, on the stack that fits best:",
+    "platforms": [
+      { "title": "Custom Web Apps & High-Performance Sites", "desc": "Built with Next.js, React.js, TypeScript, JavaScript, Node.js, and the MERN Stack for speed, scalability, and custom functionality." },
+      { "title": "PHP & Custom Backend Websites", "desc": "Dynamic portals, business platforms, and custom CMS solutions powered by PHP and modern frameworks." },
+      { "title": "WordPress Websites", "desc": "Custom themes, business sites, blogs, and WooCommerce stores that your team can update effortlessly." },
+      { "title": "Shopify Stores", "desc": "Conversion-focused online stores with custom themes, payment gateways, and streamlined checkout flows." },
+      { "title": "Wix, Webflow & No-Code Platforms", "desc": "Fast-turnaround marketing sites, portfolios, and landing pages with clean visual editing." },
+      { "title": "Every Website Type", "desc": "Corporate websites, SaaS platforms, e-commerce stores, booking sites, personal portfolios, landing pages, and full website redesigns." }
+    ],
+    "faqs": [
+      { "q": "Which platform should I choose for my website?", "a": "If you want maximum speed, SEO performance, or custom features, Next.js, React, MERN, or PHP is ideal. If you want easy content editing or a quick online store, WordPress, Shopify, or Wix works great. We help you pick the best option during our kickoff call." },
+      { "q": "Can you redesign my existing website without losing SEO rankings?", "a": "Yes. We preserve your URL structure, set up proper redirects, improve page speed, and upgrade the design so your traffic stays protected." },
+      { "q": "Will my website work properly on mobile devices?", "a": "Every website we build is designed mobile-first and tested across phones, tablets, and desktops before launch." }
+    ]
   }
 ]

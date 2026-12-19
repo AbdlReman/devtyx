@@ -7,6 +7,22 @@ export interface ServiceProcessStep {
   desc: string;
 }
 
+export interface ServiceGalleryItem {
+  src: string;
+  alt: string;
+  title?: string;
+}
+
+export interface ServicePlatformItem {
+  title: string;
+  desc: string;
+}
+
+export interface ServiceFaqItem {
+  q: string;
+  a: string;
+}
+
 export interface ServiceDetail {
   id: string;
   slug: string;
@@ -21,6 +37,12 @@ export interface ServiceDetail {
   tools: string[];
   process: ServiceProcessStep[];
   highlight?: string;
+  seoTitle?: string;
+  seoDescription?: string;
+  gallery?: ServiceGalleryItem[];
+  platformsIntro?: string;
+  platforms?: ServicePlatformItem[];
+  faqs?: ServiceFaqItem[];
 }
 
 export type ServiceInput = Omit<ServiceDetail, "id">;

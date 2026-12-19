@@ -7,6 +7,7 @@ import { isOptimizableImageSrc } from "@/lib/image";
 import RichContent from "@/components/RichContent";
 import QuickInquiryButton from "@/components/contact/QuickInquiryButton";
 import Breadcrumbs from "@/components/seo/Breadcrumbs";
+import ServiceFaqSection from "@/components/services/ServiceFaqSection";
 
 export default function ServiceDetailContent({
   service,
@@ -143,6 +144,73 @@ export default function ServiceDetailContent({
           </div>
         </section>
 
+        {(service.gallery?.length ?? 0) > 0 && (
+          <section className="lt-section-alt">
+            <div className="brelyx-container">
+              <div style={{ textAlign: "center", maxWidth: "640px", margin: "0 auto 3rem" }}>
+                <div style={{ display: "flex", justifyContent: "center" }}>
+                  <div className="lt-kicker">Selected Work</div>
+                </div>
+                <h2 className="lt-h2">Websites designed for real industries</h2>
+                <p className="lt-lead">
+                  A sample of conversion-focused sites we have designed and built across healthcare, e-commerce, construction, education, and more.
+                </p>
+              </div>
+              <div
+                className="lt-portfolio-grid"
+                style={{ display: "grid", gap: "1.5rem", gridTemplateColumns: "repeat(3, minmax(0,1fr))" }}
+              >
+                {service.gallery!.map((item) => (
+                  <div key={item.src} className="lt-card">
+                    <div className="lt-card-img lt-card-img-wide">
+                      <Image
+                        src={item.src}
+                        alt={item.alt}
+                        fill
+                        sizes="(max-width: 768px) 100vw, 33vw"
+                        className="object-cover object-top"
+                        unoptimized={!isOptimizableImageSrc(item.src)}
+                      />
+                    </div>
+                    <div className="lt-card-body">
+                      <div className="lt-card-title">{item.title ?? item.alt}</div>
+                    </div>
+                  </div>
+                ))}
+              </div>
+            </div>
+          </section>
+        )}
+
+        {(service.platforms?.length ?? 0) > 0 && (
+          <section className="lt-section">
+            <div className="brelyx-container">
+              <div style={{ textAlign: "center", maxWidth: "680px", margin: "0 auto 3rem" }}>
+                <div style={{ display: "flex", justifyContent: "center" }}>
+                  <div className="lt-kicker">Platforms</div>
+                </div>
+                <h2 className="lt-h2">Any Website, Any Platform</h2>
+                {service.platformsIntro && (
+                  <p className="lt-lead">{service.platformsIntro}</p>
+                )}
+              </div>
+              <div
+                className="lt-why-grid"
+                style={{ display: "grid", gap: "1.25rem", gridTemplateColumns: "repeat(3, minmax(0,1fr))" }}
+              >
+                {service.platforms!.map((item) => (
+                  <div key={item.title} className="lt-why-card">
+                    <div style={{ fontSize: "0.95rem", fontWeight: 700, color: "#111827", marginBottom: "0.5rem" }}>
+                      {item.title}
+                    </div>
+                    <p style={{ fontSize: "0.82rem", color: "#6B7280", lineHeight: 1.7 }}>{item.desc}</p>
+                  </div>
+                ))}
+              </div>
+            </div>
+          </section>
+        )}
+
         {/* ── Packages ──────────────────────────────────────── */}
         {packages.length > 0 && (
           <section className="lt-section-alt">
@@ -186,6 +254,10 @@ export default function ServiceDetailContent({
               </div>
             </div>
           </section>
+        )}
+
+        {(service.faqs?.length ?? 0) > 0 && (
+          <ServiceFaqSection title={service.title} items={service.faqs!} />
         )}
       </main>
     </div>
