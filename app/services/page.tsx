@@ -1,7 +1,7 @@
 ﻿import Image from "next/image";
 import Link from "next/link";
 import type { Metadata } from "next";
-import { getAllServices } from "@/lib/data/services";
+import { getAllServices, getServicePath } from "@/lib/data/services";
 import { specializedServices } from "@/lib/data/specialized-services";
 import { breadcrumbJsonLd, buildMetadata } from "@/lib/seo";
 import { isOptimizableImageSrc } from "@/lib/image";
@@ -91,7 +91,7 @@ export default function ServicesPage() {
             <div style={{ display: "grid", gap: "1.75rem", gridTemplateColumns: "repeat(3, minmax(0,1fr))" }}
               className="lt-portfolio-grid">
               {serviceDetails.map((svc) => (
-                <Link key={svc.slug} href={`/services/${svc.slug}`} className="lt-card">
+                <Link key={svc.slug} href={getServicePath(svc.slug)} className="lt-card">
                   <div className="lt-card-img lt-card-img-wide">
                     <Image
                       src={svc.image}

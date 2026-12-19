@@ -1,13 +1,15 @@
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import ServiceDetailContent from "@/components/services/ServiceDetailContent";
-import { getAllServices, getServiceBySlug } from "@/lib/data/services";
+import { getAllServices, getServiceBySlug, getServicePath } from "@/lib/data/services";
 import { getPackagesByServiceSlug } from "@/lib/data/packages";
 import { breadcrumbJsonLd, buildMetadata, faqJsonLd, serviceJsonLd } from "@/lib/seo";
 import JsonLd from "@/components/seo/JsonLd";
 
 export function generateStaticParams() {
-  return getAllServices().map((service) => ({ slug: service.slug }));
+  return getAllServices()
+    .filter((service) => service.slug !== "web-design-services")
+    .map((service) => ({ slug: service.slug }));
 }
 
 export async function generateMetadata({
@@ -17,23 +19,13 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { slug } = await params;
   const service = getServiceBySlug(slug);
-  if (!service) return {};
+  if (!service || service.slug === "web-design-services") return {};
   return buildMetadata({
     title: service.seoTitle ?? service.title,
     description: service.seoDescription ?? service.description,
-    path: `/services/${service.slug}`,
+    path: getServicePath(service.slug),
     image: service.image,
-    keywords:
-      service.slug === "web-design-services"
-        ? [
-            "web design services",
-            "custom web design",
-            "WordPress website design",
-            "Shopify website design",
-            "Wix website design",
-            service.title,
-          ]
-        : [service.category, service.title],
+    keywords: [service.category, service.title],
   });
 }
 
@@ -44,12 +36,12 @@ export default async function ServiceDetailPage({
 }) {
   const { slug } = await params;
   const service = getServiceBySlug(slug);
-  if (!service) notFound();
+  if (!service || service.slug === "web-design-services") notFound();
   const packages = getPackagesByServiceSlug(service.slug);
   const breadcrumbItems = [
     { name: "Home", path: "/" },
     { name: "Services", path: "/services" },
-    { name: service.title, path: `/services/${service.slug}` },
+    { name: service.title, path: getServicePath(service.slug) },
   ];
   return (
     <>

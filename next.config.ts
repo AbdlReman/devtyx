@@ -58,6 +58,11 @@ const nextConfig: NextConfig = {
         destination: "/crowdfunding-website-development",
         permanent: true,
       },
+      {
+        source: "/services/web-design-services",
+        destination: "/web-design-services",
+        permanent: true,
+      },
     ];
   },
   async headers() {

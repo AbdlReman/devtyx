@@ -174,7 +174,7 @@ export function serviceJsonLd(service: { title: string; description: string; slu
     "@type": "Service",
     name: service.title,
     description: service.description,
-    url: `${SITE_URL}/services/${service.slug}`,
+    url: `${SITE_URL}${service.slug === "web-design-services" ? "/web-design-services" : `/services/${service.slug}`}`,
     image: service.image,
     provider: {
       "@type": "Organization",

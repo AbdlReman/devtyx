@@ -1,7 +1,7 @@
 import type { MetadataRoute } from "next";
 import { SITE_URL } from "@/lib/seo";
 import { getAllProjects } from "@/lib/models/project";
-import { getAllServices } from "@/lib/data/services";
+import { getAllServices, getServicePath } from "@/lib/data/services";
 import { getAllBlogPosts } from "@/lib/models/blog";
 import { slugify } from "@/lib/slugify";
 
@@ -35,6 +35,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     "/enterprise-app-development",
     "/software-development-partner",
     "/custom-web-development-services",
+    "/web-design-services",
     "/custom-ecommerce-website-development-services",
     "/outsource-react-development",
     "/outsource-react-native-development",
@@ -85,10 +86,13 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     })
   );
 
-  const serviceRoutes = uniqueSlugRoutes(services, (service) => ({
-    url: `${SITE_URL}/services/${service.slug}`,
-    lastModified: new Date(),
-  }));
+  const serviceRoutes = uniqueSlugRoutes(
+    services.filter((service) => service.slug !== "web-design-services"),
+    (service) => ({
+      url: `${SITE_URL}${getServicePath(service.slug)}`,
+      lastModified: new Date(),
+    })
+  );
 
   const blogRoutes = uniqueSlugRoutes(posts, (post) => {
     const lastModified = new Date(post.date);
