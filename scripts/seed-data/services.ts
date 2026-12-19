@@ -200,7 +200,7 @@ export const legacyServices: ServiceInput[] = [
     category: "Design",
     description: "Custom web design and development services by DEVTYX. We build fast, conversion-focused websites on Next.js, React, MERN Stack, PHP, TypeScript, WordPress, Shopify, Wix, and more.",
     longDescription: "Whether you need a high-speed custom web application or a sleek, easy-to-manage business website, DEVTYX designs and builds websites tailored to your goals. From modern JavaScript frameworks like Next.js, React.js, and the MERN stack to PHP, TypeScript, WordPress, Shopify, Wix, and Webflow, we match your project with the right platform so your site looks sharp, loads fast, and turns visitors into customers.",
-    image: "/images/industries/NODEPROPTECT.jpg",
+    image: "/images/webdesign.jpg",
     features: [
       "Custom responsive web design for desktop, tablet, and mobile",
       "Full-stack development in Next.js, React.js, MERN Stack, TypeScript, JavaScript, and PHP",
