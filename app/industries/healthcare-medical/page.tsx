@@ -24,7 +24,7 @@ export const metadata: Metadata = buildMetadata({
     "healthcare website development",
     "medical website design",
     "clinic SEO",
-    "surgical instrument catalogue",
+    "surgical instrument catalog",
     "patient booking website",
     "medical practice website",
   ],

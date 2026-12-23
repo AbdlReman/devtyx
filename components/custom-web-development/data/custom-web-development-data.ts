@@ -8,7 +8,7 @@ export const trustStats = [
 export const servicePillars = [
   {
     title: "Custom website development",
-    desc: "Corporate sites, service sites, catalogues and marketing platforms with a unique design, an editable content system and technical SEO built in.",
+    desc: "Corporate sites, service sites, catalogs and marketing platforms with a unique design, an editable content system and technical SEO built in.",
   },
   {
     title: "Custom web application development",
@@ -23,21 +23,21 @@ export const servicePillars = [
 export const comparisonRows = [
   {
     aspect: "Design",
-    template: "Pre-made theme with your logo and colours",
+    template: "Pre-made theme with your logo and colors",
     website: "Unique design built around your brand and conversion goals",
     webApp: "Unique interface designed around user tasks and workflows",
   },
   {
     aspect: "Functionality",
     template: "What the plugin or theme allows",
-    website: "Tailored forms, calculators, catalogues, integrations",
+    website: "Tailored forms, calculators, catalogs, integrations",
     webApp: "Logins, roles, dashboards, workflows, payments, automation",
   },
   {
     aspect: "Performance and SEO",
     template: "Often heavy and limited by the platform",
     website: "Lightweight, server-rendered, technical SEO built in",
-    webApp: "Optimised per screen, with caching and scalable APIs",
+    webApp: "Optimized per screen, with caching and scalable APIs",
   },
   {
     aspect: "Integrations",
@@ -62,7 +62,7 @@ export const comparisonRows = [
 export const webServices = [
   {
     title: "Custom Website Development",
-    desc: "Corporate and service websites, product catalogues and lead-generation sites — unique design, fast loads, accessible markup, structured data and a CMS your team can use.",
+    desc: "Corporate and service websites, product catalogs and lead-generation sites — unique design, fast loads, accessible markup, structured data and a CMS your team can use.",
     href: "/services/web-custom-software",
   },
   {
@@ -131,7 +131,7 @@ export const packages = [
     price: "$300 – $600",
     days: "5 days",
     includes:
-      "Up to 5 responsive pages, modern UI, mobile and tablet optimisation, contact form, basic SEO, social integration",
+      "Up to 5 responsive pages, modern UI, mobile and tablet optimization, contact form, basic SEO, social integration",
   },
   {
     name: "Professional",
@@ -185,7 +185,7 @@ export const processSteps = [
 export const qualityFeatures = [
   {
     title: "Performance",
-    desc: "Optimised images, code splitting, caching and server-side rendering, with Core Web Vitals checked before launch.",
+    desc: "Optimized images, code splitting, caching and server-side rendering, with Core Web Vitals checked before launch.",
   },
   {
     title: "Technical SEO",
@@ -193,7 +193,7 @@ export const qualityFeatures = [
   },
   {
     title: "Accessibility",
-    desc: "Semantic markup, keyboard navigation, colour contrast and alt text, aligned with WCAG practices.",
+    desc: "Semantic markup, keyboard navigation, color contrast and alt text, aligned with WCAG practices.",
   },
   {
     title: "Security",
@@ -212,7 +212,7 @@ export const qualityFeatures = [
 export const portfolioHighlights = [
   {
     title: "eCommerce & marketplace builds",
-    desc: "Multi-vendor marketplaces, B2B catalogues and subscription commerce with secure checkout and inventory handling.",
+    desc: "Multi-vendor marketplaces, B2B catalogs and subscription commerce with secure checkout and inventory handling.",
     image: "/images/projects/EcommerceWeb.JPG",
     alt: "Custom eCommerce web platform built by DEVTYX",
   },
@@ -229,7 +229,7 @@ export const workList = [
   "BR Collins — DTC eCommerce for courses and educational content with subscriptions",
   "IFI Lifestyle — multi-vendor marketplace with vendor onboarding and dashboards",
   "Al Haram Store — multi-vendor marketplace with seller review before listings go live",
-  "Value Surgical — B2B surgical instrument catalogue with a quote builder",
+  "Value Surgical — B2B surgical instrument catalog with a quote builder",
   "Branded Thrift — full-stack eCommerce with filtering, sales and local SEO",
   "Victory Builders — corporate lead-generation website for construction",
   "ENT & Rhinoplasty Hub — medical clinic site with service pages and appointment requests",
@@ -242,7 +242,7 @@ export const industries = [
   { title: "Retail, eCommerce and marketplaces", desc: "Stores, multi-vendor marketplaces and B2B quote platforms." },
   { title: "Healthcare", desc: "Clinic websites, appointment booking and patient information." },
   { title: "Education and online learning", desc: "Course platforms and subscriptions." },
-  { title: "Construction and manufacturing", desc: "Lead-generation sites and product catalogues." },
+  { title: "Construction and manufacturing", desc: "Lead-generation sites and product catalogs." },
   { title: "SaaS and startups", desc: "MVPs and multi-tenant products." },
   { title: "Music, media and entertainment", desc: "Web players and creator platforms." },
 ];
@@ -266,7 +266,7 @@ export const whyChoose = [
   },
   {
     title: "Transparent starting prices",
-    desc: "Published web packages and itemised estimates for larger projects.",
+    desc: "Published web packages and itemized estimates for larger projects.",
   },
   {
     title: "Ownership by default",
@@ -299,11 +299,11 @@ export const faqItems = [
   },
   {
     q: "What is the difference between custom website development and custom web application development?",
-    a: "A custom website mainly presents information and generates leads or sales, such as a company site or catalogue. A custom web application is an interactive product with user accounts, roles, workflows and data, such as a customer portal, dashboard or SaaS platform. Many businesses need both, and we can build them on one codebase.",
+    a: "A custom website mainly presents information and generates leads or sales, such as a company site or catalog. A custom web application is an interactive product with user accounts, roles, workflows and data, such as a customer portal, dashboard or SaaS platform. Many businesses need both, and we can build them on one codebase.",
   },
   {
     q: "How much do custom web development services cost?",
-    a: "Cost depends on scope, integrations, user roles and timeline. DEVTYX publishes packages at $300–$600 (Starter), $600–$1,200 (Professional) and $1,200+ (Enterprise) on our web and custom software page, and quotes larger platforms after discovery with an itemised estimate.",
+    a: "Cost depends on scope, integrations, user roles and timeline. DEVTYX publishes packages at $300–$600 (Starter), $600–$1,200 (Professional) and $1,200+ (Enterprise) on our web and custom software page, and quotes larger platforms after discovery with an itemized estimate.",
   },
   {
     q: "How long does custom web development take?",

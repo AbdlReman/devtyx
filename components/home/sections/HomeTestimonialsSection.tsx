@@ -1,65 +1,86 @@
-﻿import Image from "next/image";
+﻿import Link from "next/link";
+import { testimonials } from "@/components/about/data/about-data";
+
+function getInitials(name: string) {
+  return name
+    .split(" ")
+    .filter(Boolean)
+    .slice(0, 2)
+    .map((w) => w[0]?.toUpperCase())
+    .join("");
+}
 
 export default function HomeTestimonialsSection() {
   return (
     <section className="lt-section">
       <div className="brelyx-container">
-        <div className="clients-grid">
-          {/* Left — image */}
-          <div className="clients-img-wrap">
-            <Image
-              src="/images/281.jpg"
-              alt="Our Client Support Team"
-              fill
-              className="object-cover"
-            />
+        <div style={{ maxWidth: "620px", margin: "0 auto 3rem", textAlign: "center" }}>
+          <div style={{ display: "flex", justifyContent: "center" }}>
+            <div className="lt-kicker">Client Stories</div>
           </div>
+          <h2 className="lt-h2">What clients say after launch</h2>
+          <p className="lt-lead">
+            Real feedback from businesses we&apos;ve designed and built for.
+          </p>
+        </div>
 
-          {/* Right — content */}
-          <div>
-            <div className="lt-kicker">Client Partnership</div>
-            <h2 className="lt-h2" style={{ marginBottom: "1.25rem" }}>
-              Senior Support From Discovery to Launch
-            </h2>
-            <p className="lt-lead" style={{ marginBottom: "2rem" }}>
-              We pair you with a dedicated team that communicates clearly, ships on schedule, and
-              stays accountable for outcomes — not just tickets closed.
-            </p>
-
-            <div style={{ display: "flex", flexDirection: "column", gap: "1rem" }}>
-              <div className="clients-feature">
-                <div className="clients-feature-icon">
-                  <svg width="18" height="18" fill="none" viewBox="0 0 24 24">
-                    <path d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />
-                  </svg>
+        <div
+          style={{ display: "grid", gap: "1.5rem", gridTemplateColumns: "repeat(3, minmax(0,1fr))" }}
+          className="lt-testimonials-grid"
+        >
+          {testimonials.map((t) => (
+            <div key={t.author} className="lt-testimonial-card" style={{ justifyContent: "space-between" }}>
+              <div>
+                <div style={{ display: "flex", gap: "0.15rem", marginBottom: "1rem" }}>
+                  {Array.from({ length: t.rating }).map((_, s) => (
+                    <span key={s} style={{ color: "#F59E0B", fontSize: "1rem" }}>
+                      ★
+                    </span>
+                  ))}
                 </div>
-                <div>
-                  <div className="clients-feature-title">High Standard</div>
-                  <p className="clients-feature-text">
-                    We maintain the highest quality standards in every project we deliver,
-                    ensuring your product exceeds expectations every time.
-                  </p>
-                </div>
+                <blockquote
+                  style={{ fontSize: "0.9rem", lineHeight: 1.8, color: "#374151", marginBottom: "1.5rem" }}
+                >
+                  &ldquo;{t.quote}&rdquo;
+                </blockquote>
               </div>
-
-              <div className="clients-feature">
-                <div className="clients-feature-icon">
-                  <svg width="18" height="18" fill="none" viewBox="0 0 24 24">
-                    <path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />
-                    <circle cx="9" cy="7" r="4" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />
-                    <path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />
-                  </svg>
+              <div
+                style={{
+                  display: "flex",
+                  alignItems: "center",
+                  gap: "0.875rem",
+                  paddingTop: "1.25rem",
+                  borderTop: "1px solid #F3F4F6",
+                }}
+              >
+                <div
+                  style={{
+                    width: "2.5rem",
+                    height: "2.5rem",
+                    borderRadius: "50%",
+                    display: "flex",
+                    alignItems: "center",
+                    justifyContent: "center",
+                    background: "#E0F4FD",
+                    color: "#6C4CFF",
+                    fontSize: "0.85rem",
+                    fontWeight: 700,
+                    flexShrink: 0,
+                  }}
+                >
+                  {getInitials(t.author)}
                 </div>
-                <div>
-                  <div className="clients-feature-title">Focus On People</div>
-                  <p className="clients-feature-text">
-                    Our people-first approach means dedicated support, transparent communication,
-                    and a team that genuinely cares about your success.
-                  </p>
+                <div style={{ flex: 1, minWidth: 0 }}>
+                  <div style={{ fontSize: "0.85rem", fontWeight: 700, color: "#111827" }}>{t.author}</div>
+                  <div style={{ fontSize: "0.72rem", color: "#9CA3AF" }}>{t.role}</div>
                 </div>
               </div>
             </div>
-          </div>
+          ))}
+        </div>
+
+        <div style={{ display: "flex", justifyContent: "center", marginTop: "2.5rem" }}>
+          <Link href="/reviews" className="lt-btn">Read All Reviews →</Link>
         </div>
       </div>
     </section>

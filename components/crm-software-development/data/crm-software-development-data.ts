@@ -50,7 +50,7 @@ export const comparisonRows = [
     custom: "Built against your own systems and APIs",
   },
   {
-    aspect: "Licence cost",
+    aspect: "License cost",
     offtheshelf: "Per-seat fees that grow with your team",
     lowcode: "Per-seat or per-app fees plus build time",
     custom: "No per-seat fees; hosting and support only",
@@ -133,12 +133,12 @@ export const crmFeatures = [
   { title: "Pipelines and deal management", desc: "Your own stages, probability, expected value, drag-and-drop board and approvals for discounts or large deals." },
   { title: "Activity timeline and communication", desc: "Calls, meetings, notes and emails logged against the record — with templates and calendar sync." },
   { title: "Tasks, reminders and workflow automation", desc: "Follow-ups, overdue alerts, lead routing, stage-change triggers and service-level timers." },
-  { title: "Quotes, orders and invoicing", desc: "Product catalogues, quotes with approval and links to billing or accounting." },
+  { title: "Quotes, orders and invoicing", desc: "Product catalogs, quotes with approval and links to billing or accounting." },
   { title: "Customer service and case management", desc: "Tickets with assignment, priorities, escalation, internal notes and a full history on the customer record." },
   { title: "Reporting and analytics", desc: "Role-based dashboards for pipeline, conversion, activity, forecast and service performance." },
   { title: "Roles, permissions and audit trails", desc: "Access by team, region or ownership — plus an audit log of who viewed or changed what." },
   { title: "Client and partner portals", desc: "Secure logins for external users who see only their own records, documents and invoices." },
-  { title: "Multi-tenant and white-label options", desc: "Separate organisations on one platform for CRM products you sell to your own customers." },
+  { title: "Multi-tenant and white-label options", desc: "Separate organizations on one platform for CRM products you sell to your own customers." },
 ];
 
 export const integrations = [
@@ -204,7 +204,7 @@ export const whyChoose = [
   { title: "Process first, features second", desc: "We map how you actually sell and serve before we design a single screen." },
   { title: "Honest build-or-buy advice", desc: "If Salesforce, HubSpot or Zoho fits, we say so." },
   { title: "A complete team under one roof", desc: "Strategy, UI/UX, web and mobile engineering, QA and launch together." },
-  { title: "No per-seat licence fees", desc: "Your costs are build, hosting and support — not a bill that grows with every hire." },
+  { title: "No per-seat license fees", desc: "Your costs are build, hosting and support — not a bill that grows with every hire." },
   { title: "Transparent pricing", desc: "Published planning estimates and clear quotes for larger work." },
   { title: "You own the code", desc: "Git repository you control from day one — full IP ownership under our client agreement." },
 ];
@@ -238,7 +238,7 @@ export const faqItems = [
   },
   {
     q: "How much does custom CRM development cost?",
-    a: "As a planning estimate, DEVTYX sees a focused first version at about $1,000 to $10,000, a full-featured CRM at $4,000 to $20,000 and an enterprise or multi-tenant system from $20,000 — quoted after discovery with an itemised estimate.",
+    a: "As a planning estimate, DEVTYX sees a focused first version at about $1,000 to $10,000, a full-featured CRM at $4,000 to $20,000 and an enterprise or multi-tenant system from $20,000 — quoted after discovery with an itemized estimate.",
   },
   {
     q: "How long does it take to build a custom CRM?",

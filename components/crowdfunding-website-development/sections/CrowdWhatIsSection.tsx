@@ -13,7 +13,7 @@ export default function CrowdWhatIsSection() {
           </h2>
           <p className="lt-lead">
             Crowdfunding website development is the design and engineering of a web platform where
-            creators or organisations publish campaigns and many supporters contribute toward a goal
+            creators or organizations publish campaigns and many supporters contribute toward a goal
             — donations, pre-orders, loans or investments — with a public site, creator and backer
             accounts, and an admin console.
           </p>

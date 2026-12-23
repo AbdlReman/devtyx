@@ -19,7 +19,7 @@ export const caseStudies: CaseStudy[] = [
   {
     id: 1, category: "E-commerce", tag: "Web Platform",
     title: "Fashion Resale Platform Scales to 100K+ Monthly Transactions",
-    description: "Replatformed a fashion resale startup onto a composable, headless architecture with real-time inventory, AI-driven recommendations, and personalised discovery.",
+    description: "Replatformed a fashion resale startup onto a composable, headless architecture with real-time inventory, AI-driven recommendations, and personalized discovery.",
     image: "/images/webportfolio_1.png", bannerImage: "/images/banerwebportfolio_1.png",
     results: ["3× conversion rate", "100K+ monthly txns", "40% faster loads"],
     tech: ["Next.js", "Node.js", "PostgreSQL", "Redis", "AWS"],
@@ -27,8 +27,8 @@ export const caseStudies: CaseStudy[] = [
   },
   {
     id: 2, category: "Fintech", tag: "AI Analytics",
-    title: "AI Financial Modelling Platform Secures $2M+ in Growth Funding",
-    description: "Built a predictive analytics engine and investor-ready dashboards for a fintech startup. Automated modelling reduced reporting from days to minutes.",
+    title: "AI Financial Modeling Platform Secures $2M+ in Growth Funding",
+    description: "Built a predictive analytics engine and investor-ready dashboards for a fintech startup. Automated modeling reduced reporting from days to minutes.",
     image: "/images/webportfolio_2.png", bannerImage: "/images/banerwebportfolio_2.png",
     results: ["$2M+ secured", "95% accuracy", "10× faster reporting"],
     tech: ["React", "Python", "TensorFlow", "GCP", "BigQuery"],
@@ -74,7 +74,7 @@ export const services: ServiceItem[] = [
     icon: <svg width="20" height="20" fill="none" viewBox="0 0 24 24"><rect x="5" y="2" width="14" height="20" rx="2" stroke="currentColor" strokeWidth="1.8"/><path d="M12 18h.01" stroke="currentColor" strokeWidth="2" strokeLinecap="round"/></svg>,
     title: "Mobile & Experience",
     description: "Native-quality mobile experiences with consistent journeys across every device and platform.",
-    features: ["iOS, Android & cross-platform", "Product discovery & UX workshops", "Prototyping & usability testing", "App store optimisation"],
+    features: ["iOS, Android & cross-platform", "Product discovery & UX workshops", "Prototyping & usability testing", "App store optimization"],
     image: "/images/services/mobile.jpg",
   },
   {
@@ -88,7 +88,7 @@ export const services: ServiceItem[] = [
     icon: <svg width="20" height="20" fill="none" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"/></svg>,
     title: "Cloud, DevOps & Security",
     description: "Resilient, observable, and secure infrastructures engineered to grow reliably with your business.",
-    features: ["Cloud architecture & migration", "CI/CD & SRE practices", "Security-first engineering", "Cost optimisation"],
+    features: ["Cloud architecture & migration", "CI/CD & SRE practices", "Security-first engineering", "Cost optimization"],
     image: "/images/services/devops.jpg",
   },
   {
@@ -120,7 +120,7 @@ export type IndustryItem = { name: string; desc: string; icon: ReactNode };
 
 export const industries: IndustryItem[] = [
   { name: "Banking & Fintech", desc: "Secure, compliant, and scalable financial products built to regulatory standard.", icon: <svg width="20" height="20" fill="none" viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"/><path d="M9 22V12h6v10" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"/></svg> },
-  { name: "E-commerce & Retail", desc: "Conversion-optimised storefronts, inventory systems, and loyalty platforms.", icon: <svg width="20" height="20" fill="none" viewBox="0 0 24 24"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"/><path d="M3 6h18M16 10a4 4 0 01-8 0" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"/></svg> },
+  { name: "E-commerce & Retail", desc: "Conversion-optimized storefronts, inventory systems, and loyalty platforms.", icon: <svg width="20" height="20" fill="none" viewBox="0 0 24 24"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"/><path d="M3 6h18M16 10a4 4 0 01-8 0" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"/></svg> },
   { name: "Healthcare & Pharma", desc: "HIPAA-compliant patient management, EHR integration, and telehealth.", icon: <svg width="20" height="20" fill="none" viewBox="0 0 24 24"><path d="M22 12h-4l-3 9L9 3l-3 9H2" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"/></svg> },
   { name: "Travel & Hospitality", desc: "Real-time booking engines, revenue management, and guest experience platforms.", icon: <svg width="20" height="20" fill="none" viewBox="0 0 24 24"><path d="M12 22s-8-4.5-8-11.8A8 8 0 0112 2a8 8 0 018 8.2c0 7.3-8 11.8-8 11.8z" stroke="currentColor" strokeWidth="1.8"/><circle cx="12" cy="10" r="3" stroke="currentColor" strokeWidth="1.8"/></svg> },
   { name: "Public Sector", desc: "Secure, accessible government digital services built for public-scale demands.", icon: <svg width="20" height="20" fill="none" viewBox="0 0 24 24"><path d="M3 21h18M3 10h18M5 6l7-3 7 3M4 10v11M20 10v11M8 10v11M12 10v11M16 10v11" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"/></svg> },
@@ -149,7 +149,7 @@ export const faqItems = [
   },
   {
     q: "How do we get started?",
-    a: "Reach out via our contact page or schedule a strategy call. We respond within 24 hours to arrange a meeting with our solutions team.",
+    a: "Reach out via our contact page or request a strategy call. We respond within 24 hours to arrange a meeting with our solutions team.",
   },
   {
     q: "How do revisions and feedback work?",

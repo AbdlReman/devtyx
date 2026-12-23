@@ -251,7 +251,7 @@ export const costGuidance = [
     desc: "Several integrations typically take 6–12 months.",
   },
   {
-    title: "Large modernization programmes",
+    title: "Large modernization programs",
     desc: "Legacy replacement can run 9–18+ months, delivered in phases.",
   },
 ];

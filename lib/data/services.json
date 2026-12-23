@@ -13,8 +13,8 @@
       "B2B & B2C customer portals",
       "API-first microservices & REST/GraphQL",
       "Design systems & component libraries",
-      "Legacy modernisation & re-platforming",
-      "Performance optimisation & Core Web Vitals"
+      "Legacy modernization & re-platforming",
+      "Performance optimization & Core Web Vitals"
     ],
     "deliverables": [
       "Technical architecture document",
@@ -30,7 +30,7 @@
       { "step": "03", "title": "Agile Build", "desc": "Two-week sprints with demo sessions keep you in the loop and ensure scope is on track." },
       { "step": "04", "title": "QA & Launch", "desc": "End-to-end testing, staging, and a phased rollout to production with zero-downtime deployment." }
     ],
-    "highlight": "We've shipped over 40 web platforms across fintech, healthcare, and e-commerce — all on time and on budget."
+    "highlight": "We've delivered 70+ products across fintech, healthcare, and e-commerce — all on time and on budget."
   },
   {
     "id": "mobile-experience",
@@ -47,7 +47,7 @@
       "Rapid prototyping & usability testing",
       "Offline-first architecture",
       "Push notifications & in-app messaging",
-      "App store optimisation & submission"
+      "App store optimization & submission"
     ],
     "deliverables": [
       "UX research report & user journey maps",
@@ -96,7 +96,7 @@
       { "step": "03", "title": "Integration", "desc": "Models and pipelines wired into your product or internal tools via clean APIs and SDKs." },
       { "step": "04", "title": "Monitor", "desc": "Drift detection, alerting, and scheduled retraining to keep models performing in production." }
     ],
-    "highlight": "Our AI systems have automated millions of decisions per month — from fraud detection to personalised recommendations."
+    "highlight": "Our AI systems have automated millions of decisions per month — from fraud detection to personalized recommendations."
   },
   {
     "id": "cloud-devops-security",
@@ -113,7 +113,7 @@
       "CI/CD pipeline implementation",
       "Container orchestration (Kubernetes, ECS)",
       "Security hardening & compliance (SOC 2, ISO 27001)",
-      "Cost optimisation & FinOps"
+      "Cost optimization & FinOps"
     ],
     "deliverables": [
       "Cloud architecture diagrams & IaC codebase",
@@ -171,7 +171,7 @@
     "tagline": "Align your technology investments with business outcomes.",
     "category": "Strategy",
     "description": "Senior advisors who help you define the right product, pick the right technology, and execute with confidence — from vision to market.",
-    "longDescription": "Technology decisions made without strategy become technical debt. Our consulting practice brings senior product and technology leaders to your table — helping you cut through complexity, align stakeholders, and build a roadmap that your engineering teams can actually execute. Whether you're a founder defining your MVP, a scale-up re-platforming, or an enterprise modernising a legacy estate, we bring the experience to ask the hard questions and make the right calls.",
+    "longDescription": "Technology decisions made without strategy become technical debt. Our consulting practice brings senior product and technology leaders to your table — helping you cut through complexity, align stakeholders, and build a roadmap that your engineering teams can actually execute. Whether you're a founder defining your MVP, a scale-up re-platforming, or an enterprise modernizing a legacy estate, we bring the experience to ask the hard questions and make the right calls.",
     "image": "/images/services/digitalstrategy.jpg",
     "features": [
       "Product vision, strategy & roadmap definition",
@@ -179,7 +179,7 @@
       "Go-to-market planning & launch strategy",
       "OKR framework & KPI definition",
       "Build vs. buy vs. partner analysis",
-      "Digital transformation programme design"
+      "Digital transformation program design"
     ],
     "deliverables": [
       "Product strategy document & 12-month roadmap",
@@ -191,7 +191,7 @@
     "tools": ["Productboard", "Miro", "Notion", "Amplitude", "Mixpanel", "Figma", "Linear", "Confluence"],
     "process": [
       { "step": "01", "title": "Immersion", "desc": "Deep dive into your business model, team, existing technology, and market position." },
-      { "step": "02", "title": "Diagnose", "desc": "We identify the critical constraints — technical, organisational, or market — that are limiting growth." },
+      { "step": "02", "title": "Diagnose", "desc": "We identify the critical constraints — technical, organizational, or market — that are limiting growth." },
       { "step": "03", "title": "Strategise", "desc": "A clear, prioritised roadmap with the rationale, trade-offs, and success criteria for each initiative." },
       { "step": "04", "title": "Activate", "desc": "We embed with your team during early execution to ensure strategy translates into shipped outcomes." }
     ],

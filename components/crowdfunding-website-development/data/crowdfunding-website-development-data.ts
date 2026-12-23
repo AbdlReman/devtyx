@@ -51,7 +51,7 @@ export const offerCards = [
 export const platformTypes = [
   {
     title: "Donation crowdfunding platforms",
-    desc: "Fundraising for causes, charities and personal appeals — campaign stories, donation checkout, donor accounts, receipts and organisation workspaces.",
+    desc: "Fundraising for causes, charities and personal appeals — campaign stories, donation checkout, donor accounts, receipts and organization workspaces.",
   },
   {
     title: "Reward-based platforms (Kickstarter-style)",
@@ -70,7 +70,7 @@ export const platformTypes = [
     desc: "A focused site for one product launch, nonprofit or event — custom page, secure checkout, progress tracking and email updates.",
   },
   {
-    title: "White-label and organisation platforms",
+    title: "White-label and organization platforms",
     desc: "Branded workspaces for associations, universities or companies — team permissions, shared reports and configurable fees.",
   },
 ];
@@ -208,7 +208,7 @@ export const whyChoose = [
 ];
 
 export const buildChecklist = [
-  "Do you want several creators or organisations to run campaigns with their own dashboards?",
+  "Do you want several creators or organizations to run campaigns with their own dashboards?",
   "Do you need platform fees, split payments, payouts or all-or-nothing funding?",
   "Do you need approvals, verification or moderation before campaigns go live?",
   "Do you want your own brand, domain, data and donor or backer relationships?",
@@ -228,7 +228,7 @@ export const caseStudy = {
 export const faqItems = [
   {
     q: "How much does crowdfunding website development cost?",
-    a: "Cost depends on your funding model, user roles, payment setup, verification needs, integrations and design depth. A single-campaign site costs far less than a multi-creator platform with payouts and moderation. We give a written, itemised estimate after a discovery call. Payment provider fees, legal advice, licences and marketing are separate from development costs.",
+    a: "Cost depends on your funding model, user roles, payment setup, verification needs, integrations and design depth. A single-campaign site costs far less than a multi-creator platform with payouts and moderation. We give a written, itemized estimate after a discovery call. Payment provider fees, legal advice, licenses and marketing are separate from development costs.",
   },
   {
     q: "How long does it take to build a crowdfunding website?",
@@ -243,7 +243,7 @@ export const faqItems = [
     a: "We integrate providers such as Stripe and PayPal, plus regional gateways depending on your market. For multi-creator platforms we recommend a provider with marketplace features so onboarding, split payments and payouts are handled by a regulated partner.",
   },
   {
-    q: "Do I need a licence to run a crowdfunding platform?",
+    q: "Do I need a license to run a crowdfunding platform?",
     a: "It depends on your model and country. Donation and reward platforms that use a regulated payment partner often face fewer licensing requirements, while equity and lending platforms are regulated. DEVTYX builds the software but does not give legal advice — speak to a qualified lawyer in your jurisdiction before launch.",
   },
   {

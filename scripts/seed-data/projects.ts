@@ -87,10 +87,10 @@ export const legacyProjects: ProjectInput[] = [
   },
   {
     slug: "myidocusa",
-    title: "MyIDoc USA",
+    title: "MYiDocUSA",
     tagline: "Telehealth Clinic Platform",
     description: "A highly ranked US telehealth clinic platform connecting patients with medical experts from the comfort of home.",
-    longDescription: "MyIDoc USA is a full-stack telehealth platform built with Next.js and MongoDB. The application enables patients to connect with licensed medical professionals via video consultations, manage appointments, access prescriptions, and maintain their medical history — all from the comfort of home. Designed for the US healthcare market with HIPAA considerations.",
+    longDescription: "MYiDocUSA is a full-stack telehealth platform built with Next.js and MongoDB. The application enables patients to connect with licensed medical professionals via video consultations, manage appointments, access prescriptions, and maintain their medical history — all from the comfort of home. Designed for the US healthcare market with HIPAA considerations.",
     image: "/images/projects/MyIdocUSA.JPG",
     category: "Healthcare",
     tech: ["Next.js", "MongoDB", "Node.js", "TypeScript"],

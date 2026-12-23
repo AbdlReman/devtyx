@@ -7,14 +7,15 @@
 
 export const testimonials = [
   {
-    quote: "Amazing experience. They developed my brandedthrift store website with great attention to detail. The site is fast, responsive, and looks exactly how I envisioned it. Great communication and excellent technical skills.",
+    quote: "Amazing experience. They developed my Branded Thrift store website with great attention to detail. The site is fast, responsive, and looks exactly how I envisioned it. Great communication and excellent technical skills.",
     author: "Branded Thrift",
     role: "Store Owner",
     company: "Branded Thrift",
+    companyUrl: "https://www.brandedthrift.store/",
     rating: 5,
   },
   {
-    quote: "Website development service se bohat mutmaeen hoon. Main ne apni e-commerce website Al Haram Store banwai aur result meri expectations se bhi behtar raha.",
+    quote: "I am very satisfied with the website development service. I had my Al Haram Store e-commerce website built, and the result was even better than I expected.",
     author: "Ahmed Bhai",
     role: "Owner, Al Haram Store",
     company: "Al Haram Store",
@@ -22,7 +23,7 @@ export const testimonials = [
     rating: 5,
   },
   {
-    quote: "Highly Recommended for Web Development & SEO.",
+    quote: "Highly recommended for web development and SEO.",
     author: "Skardu Expedition",
     role: "Client",
     company: "Skardu Expedition",
@@ -44,6 +45,6 @@ export const aboutStats = [
   { num: "23+", desc: "Countries with active projects" },
   { num: "98%", desc: "Client satisfaction rate" },
   { num: "5+", desc: "Years of cloud & software delivery" },
-  { num: "250+", desc: "Active enterprise clients" },
-  { num: "50+", desc: "Senior engineers & designers" },
+  { num: "120+", desc: "Clients served" },
+  { num: "100%", desc: "Code ownership on delivery" },
 ];

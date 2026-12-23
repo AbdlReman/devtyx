@@ -33,38 +33,38 @@ export default function HomeHeroSection() {
 
       <div className="brelyx-container" style={{ position: "relative", zIndex: 1 }}>
 
-        {/* Badge */}
+        {/* Trust line */}
         <div style={{ display: "flex", justifyContent: "center" }}>
-          <div className="hero-p-badge">
-            <span className="hero-p-badge-dot" />
-            Digital Agency · AI-Powered Solutions
-            <span className="hero-p-badge-tag">NEW</span>
-          </div>
+          <Link href="/reviews" className="hero-p-badge hero-p-badge-link">
+            <span className="hero-p-badge-stars" aria-hidden="true">★★★★★</span>
+            Rated on Google · Clutch · GoodFirms
+          </Link>
         </div>
 
         {/* Headline */}
         <h1 className="hero-p-h1">
-          We Craft Digital Products{" "}
+          Custom Websites & Apps{" "}
           <br />
-          <span className="hero-p-h1-gradient">That Scale</span>
+          <span className="hero-p-h1-gradient">That Win Clients</span>
         </h1>
 
         {/* Subtext */}
         <p className="hero-p-sub">
-          DEVTYX designs and delivers cloud-native web, mobile, and AI solutions
-          that take ambitious teams from idea to production — fast, secure, and built to last.
+          DEVTYX designs and builds fast, conversion-focused websites, online stores, and custom
+          software for businesses in the US, UK, UAE, and beyond. 70+ products delivered, 100% code
+          ownership, and packages starting at $300.
         </p>
 
         {/* CTA buttons */}
         <div className="hero-p-ctas">
           <Link href="/contact" className="hero-p-btn">
-            Start Your Project
+            Get a Free Quote
             <svg width="15" height="15" fill="none" viewBox="0 0 24 24">
               <path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"/>
             </svg>
           </Link>
           <Link href="/portfolio" className="hero-p-ghost">
-            View Case Studies
+            See Our Work
             <svg width="14" height="14" fill="none" viewBox="0 0 24 24">
               <path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
             </svg>
@@ -113,7 +113,7 @@ export default function HomeHeroSection() {
             <div className="hero-screen-img">
               <Image
                 src="/images/786.jpg"
-                alt="DEVTYX — Digital Product"
+                alt="DEVTYX website and web app work"
                 fill
                 className="object-cover object-top"
                 priority

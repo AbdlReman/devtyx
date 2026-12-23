@@ -3,6 +3,7 @@ import Link from "next/link";
 import type { Project } from "@/lib/models/project";
 import type { BreadcrumbItem } from "@/lib/seo";
 import { isOptimizableImageSrc } from "@/lib/image";
+import { formatCategoryLabel, getCaseStudyCopy } from "@/lib/portfolio-display";
 import RichContent from "@/components/RichContent";
 import Breadcrumbs from "@/components/seo/Breadcrumbs";
 
@@ -20,7 +21,7 @@ export default function PortfolioDetailContent({
         <section className="hero-purple-section" style={{ paddingBottom: "5rem" }}>
           <div className="brelyx-container" style={{ position: "relative" }}>
             {breadcrumbItems && <Breadcrumbs items={breadcrumbItems} />}
-            <div className="hero-p-badge">● {project.category}</div>
+            <div className="hero-p-badge">● {formatCategoryLabel(project.category)}</div>
             <h1 className="slug-h1">{project.title}</h1>
             <p className="hero-p-sub">{project.tagline}</p>
             {project.url && (
@@ -53,6 +54,15 @@ export default function PortfolioDetailContent({
                     priority
                     unoptimized={!isOptimizableImageSrc(project.image)}
                   />
+                </div>
+
+                <div className="portfolio-detail-csr">
+                  {(["challenge", "solution", "result"] as const).map((key) => (
+                    <div key={key} className="portfolio-detail-csr-item">
+                      <div className="lt-sidebar-section-label">{key.charAt(0).toUpperCase() + key.slice(1)}</div>
+                      <p>{getCaseStudyCopy(project)[key]}</p>
+                    </div>
+                  ))}
                 </div>
 
                 <div style={{ marginBottom: "2rem" }}>
@@ -101,7 +111,7 @@ export default function PortfolioDetailContent({
                 <div className="lt-sidebar-card" style={{ display: "flex", flexDirection: "column", gap: "1.5rem" }}>
                   <div>
                     <div className="lt-sidebar-section-label">Category</div>
-                    <div style={{ fontSize: "0.9rem", color: "#111827", fontWeight: 600 }}>{project.category}</div>
+                    <div style={{ fontSize: "0.9rem", color: "#111827", fontWeight: 600 }}>{formatCategoryLabel(project.category)}</div>
                   </div>
                   {project.year && (
                     <div>

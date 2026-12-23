@@ -51,7 +51,7 @@ export const reactServices = [
   },
   {
     title: "Next.js Development",
-    desc: "Server-rendered and statically generated React for websites and web apps that must load fast and rank in search. We use Next.js for company sites, marketplaces and catalogues.",
+    desc: "Server-rendered and statically generated React for websites and web apps that must load fast and rank in search. We use Next.js for company sites, marketplaces and catalogs.",
     links: [
       { label: "custom web development services", href: "/custom-web-development-services" },
       {
@@ -223,7 +223,7 @@ export const costDrivers = [
   },
   {
     title: "Extras outside the build",
-    desc: "Hosting, third-party licences, app store fees and QA.",
+    desc: "Hosting, third-party licenses, app store fees and QA.",
   },
 ];
 
@@ -340,12 +340,12 @@ export const portfolioProjects = [
   },
   {
     title: "Value Surgical",
-    desc: "A B2B surgical instrument catalogue with a quote builder.",
+    desc: "A B2B surgical instrument catalog with a quote builder.",
     stack: "Next.js, React, Node.js, MongoDB, TypeScript, Tailwind CSS",
     href: "/portfolio/value-surgical",
     image:
       "https://res.cloudinary.com/ldl4gf70/image/upload/v1790243092/ez-process-solution/gafonnoigjke5lcj9wbv.jpg",
-    alt: "Value Surgical B2B catalogue built with React by DEVTYX",
+    alt: "Value Surgical B2B catalog built with React by DEVTYX",
   },
   {
     title: "Victory Builders",
@@ -406,7 +406,7 @@ export const portfolioProjects = [
 export const testimonials = [
   {
     quote:
-      "Amazing experience. They developed my brandedthrift store website with great attention to detail. The site is fast, responsive, and looks exactly how I envisioned it. Great communication and excellent technical skills.",
+      "Amazing experience. They developed my Branded Thrift store website with great attention to detail. The site is fast, responsive, and looks exactly how I envisioned it. Great communication and excellent technical skills.",
     author: "Store Owner, Branded Thrift",
     rating: "5 stars",
   },
@@ -415,7 +415,6 @@ export const testimonials = [
       "I am very satisfied with the website development service. I had my Al Haram Store e-commerce website built and the result was better than my expectations.",
     author: "Ahmed Bhai, Owner, Al Haram Store",
     rating: "5 stars",
-    note: "Original review in Roman Urdu on our reviews page.",
   },
 ];
 
@@ -438,7 +437,7 @@ export const whyChoose = [
   },
   {
     title: "No pricing surprises",
-    desc: "Pricing is agreed after a free discovery call, with an itemised estimate.",
+    desc: "Pricing is agreed after a free discovery call, with an itemized estimate.",
   },
   {
     title: "Honest advice",
@@ -453,7 +452,7 @@ export const faqItems = [
   },
   {
     q: "How much does it cost to outsource React JS development?",
-    a: "It depends on scope, seniority, region and engagement model. Published hourly ranges run from roughly $25 to $50 in South Asia to $100 to $200 in the United States for agency or contractor work, and our region table above lists the sources. DEVTYX quotes after a free discovery call with an itemised estimate, so you pay for a defined outcome rather than a guess.",
+    a: "It depends on scope, seniority, region and engagement model. Published hourly ranges run from roughly $25 to $50 in South Asia to $100 to $200 in the United States for agency or contractor work, and our region table above lists the sources. DEVTYX quotes after a free discovery call with an itemized estimate, so you pay for a defined outcome rather than a guess.",
   },
   {
     q: "Should I choose a dedicated team, staff augmentation or fixed scope?",
@@ -472,7 +471,7 @@ export const faqItems = [
     a: "Yes. We build React single-page applications, Next.js websites and web apps, and React Native mobile apps for iOS and Android. Our portfolio includes Next.js platforms such as Node PropTech and IFI Lifestyle and a React Native app, LeafEM.",
   },
   {
-    q: "Can you take over or modernise an existing React codebase?",
+    q: "Can you take over or modernize an existing React codebase?",
     a: "Yes. We start with a code and architecture review, then agree whether to refactor, upgrade or rebuild in stages. Typical work includes moving to TypeScript and modern hooks, upgrading frameworks, improving performance and adding tests.",
   },
   {

@@ -1,7 +1,7 @@
 import { ImageResponse } from "next/og";
 
 export const runtime = "edge";
-export const alt = "DEVTYX — Innovative IT & Digital Transformation Partner";
+export const alt = "DEVTYX — Web Design, eCommerce & Custom Web App Development";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
@@ -45,13 +45,13 @@ export default function OpenGraphImage() {
         <div style={{ display: "flex", flexDirection: "column", gap: 18, maxWidth: 900 }}>
           <div
             style={{
-              fontSize: 64,
+              fontSize: 52,
               fontWeight: 800,
               lineHeight: 1.12,
               letterSpacing: "-0.03em",
             }}
           >
-            We Craft Digital Products That Scale
+            {"Custom Websites, Web Apps & Mobile Apps That Win Clients"}
           </div>
           <div
             style={{
@@ -61,7 +61,7 @@ export default function OpenGraphImage() {
               maxWidth: 820,
             }}
           >
-            Web, mobile, cloud, and AI solutions for ambitious teams worldwide.
+            Fast, conversion-focused websites, online stores, and custom software.
           </div>
         </div>
 

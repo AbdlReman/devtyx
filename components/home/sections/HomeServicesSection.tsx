@@ -123,6 +123,12 @@ function SpecializedOfferingsCarousel() {
   );
 }
 
+const FEATURED_HREFS = [
+  "/services/web-custom-software",
+  "/services/mobile-experience",
+  "/services/data-ai",
+];
+
 export default function HomeServicesSection() {
   const featured = services.slice(0, 3);
 
@@ -150,13 +156,13 @@ export default function HomeServicesSection() {
           {featured.map((svc, i) => (
             <Link
               key={svc.title}
-              href="/services"
+              href={FEATURED_HREFS[i] ?? "/services"}
               className={`lt-svc-card ${i === 1 ? "lt-svc-card-active" : ""}`}
             >
               <div className="lt-svc-icon">{svc.icon}</div>
               <h3 className="lt-svc-title">{svc.title}</h3>
               <p className="lt-svc-desc">{svc.description}</p>
-              <span className="lt-svc-link">Get Started <span>→</span></span>
+              <span className="lt-svc-link">View Service <span>→</span></span>
             </Link>
           ))}
         </div>

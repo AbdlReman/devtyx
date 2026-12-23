@@ -80,7 +80,7 @@ export default function CrowdTechProcessSection() {
         <div style={{ textAlign: "center", maxWidth: "680px", margin: "0 auto 2rem" }}>
           <h2 className="lt-h2">Pricing and Timelines</h2>
           <p className="lt-lead">
-            We scope each project and give a written, itemised estimate after discovery. Main cost
+            We scope each project and give a written, itemized estimate after discovery. Main cost
             drivers:
           </p>
         </div>

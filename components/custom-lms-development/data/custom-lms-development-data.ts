@@ -58,7 +58,7 @@ export const comparisonRows = [
   {
     aspect: "Running cost",
     saas: "Per-user or per-seat fees that grow with learners",
-    moodle: "Hosting, upgrades and plugin maintenance, no licence fee",
+    moodle: "Hosting, upgrades and plugin maintenance, no license fee",
     custom: "Hosting and support, no per-learner fees",
   },
   {
@@ -144,11 +144,11 @@ export const lmsFeatures = [
   },
   {
     title: "Multi-tenant and white-label LMS",
-    desc: "Separate organisations with their own branding, domains, catalogues and reports — often the reason to go custom.",
+    desc: "Separate organizations with their own branding, domains, catalogs and reports — often the reason to go custom.",
   },
   {
     title: "Payments and ecommerce",
-    desc: "Course sales, subscriptions, bundles, coupons, company seat licences and invoices through Stripe or another gateway.",
+    desc: "Course sales, subscriptions, bundles, coupons, company seat licenses and invoices through Stripe or another gateway.",
   },
   {
     title: "Mobile apps and offline learning",
@@ -160,7 +160,7 @@ export const integrations = [
   { name: "Single sign-on (SSO)", what: "One login, automatic account creation and removal", examples: "SAML 2.0, OpenID Connect, Entra ID, Google Workspace, Okta" },
   { name: "HRIS and HR systems", what: "Sync employees, departments and managers; push completions back", examples: "Workday, BambooHR, custom HR databases" },
   { name: "Video and live classes", what: "Schedule, launch and record live sessions from inside the course", examples: "Zoom, Google Meet, Microsoft Teams, WebRTC" },
-  { name: "Payments", what: "Sell courses, subscriptions and seat licences", examples: "Stripe, PayPal and local gateways" },
+  { name: "Payments", what: "Sell courses, subscriptions and seat licenses", examples: "Stripe, PayPal and local gateways" },
   { name: "CRM and marketing", what: "Learner records, onboarding emails and customer education tracking", examples: "HubSpot, Salesforce or your CRM" },
   { name: "SIS and content tools", what: "Sync enrolments and import authoring packages", examples: "LTI 1.3, SCORM/xAPI from Articulate and Captivate" },
 ];
@@ -277,7 +277,7 @@ export const faqItems = [
   },
   {
     q: "How much does custom LMS development cost?",
-    a: "As a planning estimate, DEVTYX sees focused MVPs at about $1,000 to $10,000, full-featured platforms at $4,000 to $20,000 and enterprise or multi-tenant systems from $20,000 — quoted after discovery with an itemised estimate. Small course websites can start from our $300 to $1,200+ web packages.",
+    a: "As a planning estimate, DEVTYX sees focused MVPs at about $1,000 to $10,000, full-featured platforms at $4,000 to $20,000 and enterprise or multi-tenant systems from $20,000 — quoted after discovery with an itemized estimate. Small course websites can start from our $300 to $1,200+ web packages.",
   },
   {
     q: "How long does it take to build a custom LMS?",

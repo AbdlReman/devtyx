@@ -1,5 +1,6 @@
 import { ObjectId } from "mongodb";
 import { getDb } from "@/lib/mongodb";
+import { presentProject } from "@/lib/portfolio-display";
 
 export interface Project {
   id: string;
@@ -16,6 +17,9 @@ export interface Project {
   features: string[];
   year?: string;
   highlight?: string;
+  challenge?: string;
+  solution?: string;
+  result?: string;
 }
 
 export type ProjectInput = Omit<Project, "id">;
@@ -35,13 +39,13 @@ function toProject(doc: ProjectDoc): Project {
   const { _id, createdAt, updatedAt, ...rest } = doc;
   void createdAt;
   void updatedAt;
-  return {
+  return presentProject({
     id: _id!.toString(),
     ...rest,
     detailImages: rest.detailImages ?? [],
     tech: rest.tech ?? [],
     features: rest.features ?? [],
-  };
+  });
 }
 
 export async function getAllProjects(): Promise<Project[]> {

@@ -15,7 +15,7 @@ export default function HomeCtaSection() {
         <h2 className="dark-cta-h2">
           Ready to Build Something{" "}
           <br />
-          That Scales?
+          That Wins Clients?
         </h2>
         <p
           style={{
@@ -26,10 +26,12 @@ export default function HomeCtaSection() {
             margin: "0 auto 2rem",
           }}
         >
-          Tell us about your product goals — we&apos;ll map the right engagement model and share
-          next steps within one business day.
+          Tell us about your website, store, or app. We&apos;ll reply with next steps within one business day.
         </p>
-        <Link href="/contact" className="dark-cta-btn">Book a Strategy Call →</Link>
+        <div style={{ display: "flex", justifyContent: "center", gap: "1rem", flexWrap: "wrap" }}>
+          <Link href="/contact" className="dark-cta-btn">Get a Free Quote →</Link>
+          <Link href="/contact" className="hero-p-ghost">Request a Strategy Call</Link>
+        </div>
       </div>
     </div>
   );

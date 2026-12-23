@@ -48,7 +48,7 @@ export default function WebTechPackagesSection() {
           <h2 className="lt-h2">Packages and Pricing</h2>
           <p className="lt-lead">
             Clear starting points for many projects. Larger platforms are quoted after discovery
-            with an itemised estimate.
+            with an itemized estimate.
           </p>
         </div>
 

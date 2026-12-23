@@ -21,11 +21,11 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: "DEVTYX | Innovative IT & Digital Transformation Partner",
+    default: "DEVTYX | Web Design, eCommerce & Custom Web App Development",
     template: `%s | ${SITE_NAME}`,
   },
   description:
-    "DEVTYX is a technology partner for web, mobile, cloud, and AI solutions, helping businesses accelerate digital transformation.",
+    "DEVTYX builds fast, conversion-focused websites, online stores, and custom web apps for businesses worldwide. 70+ products delivered. Get a free quote.",
   keywords: DEFAULT_KEYWORDS,
   robots: { index: true, follow: true },
   icons: {

@@ -155,7 +155,7 @@ export default function HealthcareContent() {
               >
                 <Image
                   src="/images/industries/valuesurgical.jpg"
-                  alt="Value Surgical catalogue on a laptop and phone"
+                  alt="Value Surgical catalog on a laptop and phone"
                   fill
                   priority
                   sizes="(max-width: 767px) 100vw, 40vw"

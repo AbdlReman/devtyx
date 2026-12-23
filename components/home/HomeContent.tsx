@@ -9,6 +9,7 @@ import HomeCtaSection from "./sections/HomeCtaSection";
 import HomeFaqSection from "./sections/HomeFaqSection";
 import HomeHeroSection from "./sections/HomeHeroSection";
 // import HomeIndustriesSection from "./sections/HomeIndustriesSection";
+import HomePackagesSection from "./sections/HomePackagesSection";
 import HomeServicesSection from "./sections/HomeServicesSection";
 import HomeStatsSection from "./sections/HomeStatsSection";
 import HomeTestimonialsSection from "./sections/HomeTestimonialsSection";
@@ -26,20 +27,20 @@ export default function HomeContent({ projects, posts }: { projects: Project[]; 
         <HomeAboutSection />
         {/* 4. Services — 3 cards, middle highlighted */}
         <HomeServicesSection />
-        {/* 5. Portfolio showcase with arrows */}
+        {/* 5. Packages preview */}
+        <HomePackagesSection />
+        {/* 6. Portfolio showcase with arrows */}
         <HomeCaseStudiesSection projects={projects} />
-        {/* 6. CTA Banner */}
-        <HomeCtaSection />
-        {/* 7. Clients / Testimonial (2-col) */}
+        {/* 7. Clients / testimonials */}
         <HomeTestimonialsSection />
-        {/* 8. Stats strip (purple numbers) */}
-        <HomeStatsSection />
-        {/* 9. Industries */}
-        {/* <HomeIndustriesSection /> */}
-        {/* 10. Blog / News */}
-        <HomeBlogSection posts={posts} />
-        {/* 11. CTA Banner (repeat) */}
+        {/* 8. CTA Banner */}
         <HomeCtaSection />
+        {/* 9. Stats strip (purple numbers) */}
+        <HomeStatsSection />
+        {/* 10. Industries */}
+        {/* <HomeIndustriesSection /> */}
+        {/* 11. Blog / News */}
+        <HomeBlogSection posts={posts} />
         {/* 12. FAQ */}
         <HomeFaqSection />
       </main>

@@ -21,7 +21,7 @@ export const heroImages = [
   },
   {
     src: "/images/industries/valuesurgical.jpg",
-    alt: "Value Surgical instrument catalogue on laptop and phone",
+    alt: "Value Surgical instrument catalog on laptop and phone",
     position: "center",
   },
   {
@@ -91,12 +91,12 @@ export const coreIndustries: IndustryCard[] = [
     description:
       "Patient-friendly clinic websites, medical equipment portals, and online booking experiences built for clarity, accessibility, and search visibility.",
     image: "/images/industries/valuesurgical.jpg",
-    imageAlt: "Value Surgical catalogue shown on a laptop and phone",
+    imageAlt: "Value Surgical catalog shown on a laptop and phone",
     imagePosition: "center",
     featured: [
       { title: "ENT & Rhinoplasty Hub", href: "/portfolio/ent-rhinoplasty-hub" },
       { title: "Value Surgical", href: "/portfolio/value-surgical" },
-      { title: "MyIDoc USA", href: "/portfolio/myidocusa" },
+      { title: "MYiDocUSA", href: "/portfolio/myidocusa" },
     ],
     cta: "Explore Healthcare Solutions →",
   },
@@ -174,8 +174,8 @@ export const additionalSectors: AdditionalSector[] = [
   },
   {
     title: "Home & Local Services",
-    detail: "LeafEm, on-demand booking apps",
-    links: [{ label: "LeafEm", href: "/portfolio/leafem" }],
+    detail: "LeafEM, on-demand booking apps",
+    links: [{ label: "LeafEM", href: "/portfolio/leafem" }],
   },
   {
     title: "Food & Grocery Delivery",

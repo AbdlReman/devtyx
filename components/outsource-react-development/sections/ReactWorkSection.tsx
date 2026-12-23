@@ -100,11 +100,6 @@ export default function ReactWorkSection() {
               <p style={{ fontSize: "0.86rem", fontWeight: 700, color: "#111827", margin: 0 }}>
                 {item.author}
               </p>
-              {"note" in item && item.note ? (
-                <p style={{ fontSize: "0.78rem", color: "#9CA3AF", margin: "0.35rem 0 0" }}>
-                  {item.note}
-                </p>
-              ) : null}
             </div>
           ))}
         </div>

@@ -11,7 +11,7 @@ export default function ReactCostSection() {
           </div>
           <h2 className="lt-h2">Outsourcing Cost for React Development: What Drives the Price</h2>
           <p className="lt-lead">
-            DEVTYX quotes React projects after a free discovery call, with an itemised estimate you
+            DEVTYX quotes React projects after a free discovery call, with an itemized estimate you
             can compare. We do not publish a one-size-fits-all price because the cost of React
             development depends on a few clear factors:
           </p>
@@ -124,19 +124,7 @@ export default function ReactCostSection() {
         <p style={{ fontSize: "0.86rem", color: "#6B7280", lineHeight: 1.7, marginBottom: "1.25rem" }}>
           Axtra also reports that most agencies listed on Clutch for Pakistan, India, Ukraine and
           Latin America state hourly bands of $25 to $49, while US agencies state $100 to $149.
-          Sources:{" "}
-          <a href="https://threecircle.io" target="_blank" rel="noopener noreferrer" style={{ color: "#6C4CFF" }}>
-            Three Circle
-          </a>
-          ,{" "}
-          <a href="https://jumpgrowth.com" target="_blank" rel="noopener noreferrer" style={{ color: "#6C4CFF" }}>
-            JumpGrowth
-          </a>
-          ,{" "}
-          <a href="https://axtrastudios.com" target="_blank" rel="noopener noreferrer" style={{ color: "#6C4CFF" }}>
-            Axtra Studios
-          </a>
-          .
+          Sources: Three Circle, JumpGrowth, and Axtra Studios.
         </p>
 
         <div
@@ -161,7 +149,7 @@ export default function ReactCostSection() {
               weekly demo and a shared board before you sign.
             </li>
             <li style={{ fontSize: "0.88rem", color: "#4B5563", lineHeight: 1.7 }}>
-              Ask every vendor what is excluded: design, QA, hosting, licences and post-launch
+              Ask every vendor what is excluded: design, QA, hosting, licenses and post-launch
               support.
             </li>
           </ul>

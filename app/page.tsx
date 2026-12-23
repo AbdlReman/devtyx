@@ -7,9 +7,9 @@ import { getBlogPostsListing } from "@/lib/models/blog";
 export const dynamic = "force-dynamic";
 
 export const metadata: Metadata = buildMetadata({
-  title: "DEVTYX | Innovative IT & Digital Transformation Partner",
+  title: "DEVTYX | Web Design, eCommerce & Custom Web App Development",
   description:
-    "DEVTYX is a technology partner for web, mobile, cloud, and AI solutions, helping businesses accelerate digital transformation.",
+    "DEVTYX builds fast, conversion-focused websites, online stores, and custom web apps for businesses worldwide. 70+ products delivered. Get a free quote.",
   path: "/",
 });
 

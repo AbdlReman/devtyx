@@ -19,7 +19,7 @@ export default function HomeBlogSection({ posts }: { posts: BlogPost[] }) {
       <div className="brelyx-container">
         <div style={{ marginBottom: "3.5rem" }}>
           <div className="lt-kicker">Blog</div>
-          <h2 className="lt-h2">Our Latest News And Article</h2>
+          <h2 className="lt-h2">Our Latest News &amp; Articles</h2>
         </div>
 
         <div className="blog-grid">

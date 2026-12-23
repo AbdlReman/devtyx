@@ -9,6 +9,7 @@ export default function HomeTechMarqueeSection() {
   return (
     <div className="partner-strip">
       <div className="brelyx-container">
+        <p className="partner-strip-label">Technologies &amp; platforms we build with</p>
         <div className="partner-marquee">
           <div className="partner-list">
             {partners.map((name) => (

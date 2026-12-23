@@ -5,6 +5,7 @@ import Link from "next/link";
 import { useMemo, useState } from "react";
 import type { Project } from "@/lib/models/project";
 import { isOptimizableImageSrc } from "@/lib/image";
+import { formatCategoryLabel, getCaseStudyCopy } from "@/lib/portfolio-display";
 import { slugify } from "@/lib/slugify";
 
 const ACTORS_BY_CATEGORY: Record<string, string[]> = {
@@ -16,6 +17,8 @@ const ACTORS_BY_CATEGORY: Record<string, string[]> = {
   Blog: ["Reader", "Publisher", "Admin"],
   Fintech: ["User", "Analyst", "Admin"],
   Travel: ["Traveler", "Partner", "Admin"],
+  "Web Development": ["Visitor", "Customer", "Admin"],
+  "Mobile App": ["User", "Operator", "Admin"],
 };
 
 function getActors(project: Project): string[] {
@@ -31,7 +34,7 @@ function getPlatformTag(project: Project): string {
 
 export default function HomeCaseStudiesSection({ projects }: { projects: Project[] }) {
   const categories = useMemo(
-    () => ["All", ...Array.from(new Set(projects.map((p) => p.category)))],
+    () => ["All", ...Array.from(new Set(projects.map((p) => formatCategoryLabel(p.category))))],
     [projects]
   );
 
@@ -42,7 +45,7 @@ export default function HomeCaseStudiesSection({ projects }: { projects: Project
     const list =
       activeCategory === "All"
         ? projects
-        : projects.filter((p) => p.category === activeCategory);
+        : projects.filter((p) => formatCategoryLabel(p.category) === activeCategory);
     return list.slice(0, 8);
   }, [projects, activeCategory]);
 
@@ -66,8 +69,8 @@ export default function HomeCaseStudiesSection({ projects }: { projects: Project
     setActive((a) => (a + 1) % filtered.length);
   };
 
-  const features = (cs?.features ?? []).slice(0, 6);
-  const actors = cs ? getActors(cs) : [];
+  const study = cs ? getCaseStudyCopy(cs) : null;
+  const actors = cs ? getActors({ ...cs, category: formatCategoryLabel(cs.category) }) : [];
   const platformTag = cs ? getPlatformTag(cs) : "WEB";
 
   return (
@@ -95,7 +98,7 @@ export default function HomeCaseStudiesSection({ projects }: { projects: Project
               className={`lt-filter-tab${activeCategory === cat ? " active" : ""}`}
               onClick={() => selectCategory(cat)}
             >
-              {cat}
+              {formatCategoryLabel(cat)}
             </button>
           ))}
         </div>
@@ -116,31 +119,24 @@ export default function HomeCaseStudiesSection({ projects }: { projects: Project
             </div>
 
             <div className="home-portfolio-details">
-              <div className="home-portfolio-category">{cs.category}</div>
+              <div className="home-portfolio-category">{formatCategoryLabel(cs.category)}</div>
               <h3 className="home-portfolio-title">{cs.title}</h3>
               <p className="home-portfolio-desc">{cs.description || cs.tagline}</p>
 
-              {features.length > 0 && (
-                <div className="home-portfolio-block">
-                  <div className="home-portfolio-block-label">Functionalities</div>
-                  <ul className="home-portfolio-features">
-                    {features.map((feature) => (
-                      <li key={feature}>
-                        <span className="home-portfolio-check" aria-hidden="true">
-                          <svg width="12" height="12" viewBox="0 0 24 24" fill="none">
-                            <path
-                              d="M5 13l4 4L19 7"
-                              stroke="currentColor"
-                              strokeWidth="2.5"
-                              strokeLinecap="round"
-                              strokeLinejoin="round"
-                            />
-                          </svg>
-                        </span>
-                        <span>{feature}</span>
-                      </li>
-                    ))}
-                  </ul>
+              {study && (
+                <div className="home-portfolio-csr">
+                  <div className="home-portfolio-block">
+                    <div className="home-portfolio-block-label">Challenge</div>
+                    <p className="home-portfolio-desc">{study.challenge}</p>
+                  </div>
+                  <div className="home-portfolio-block">
+                    <div className="home-portfolio-block-label">Solution</div>
+                    <p className="home-portfolio-desc">{study.solution}</p>
+                  </div>
+                  <div className="home-portfolio-block">
+                    <div className="home-portfolio-block-label">Result</div>
+                    <p className="home-portfolio-desc">{study.result}</p>
+                  </div>
                 </div>
               )}
 

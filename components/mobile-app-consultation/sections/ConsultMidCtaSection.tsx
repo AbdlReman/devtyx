@@ -12,9 +12,9 @@ export default function ConsultMidCtaSection() {
           <QuickInquiryButton
             className="dark-cta-btn"
             source="Mobile App Consultation"
-            defaultMessage="I'd like to book a strategy call for my app. "
+            defaultMessage="I'd like to request a strategy call for my app. "
           >
-            Book Your Strategy Call →
+            Request a Strategy Call →
           </QuickInquiryButton>
         </div>
       </div>

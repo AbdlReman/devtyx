@@ -92,6 +92,7 @@ export default function Footer() {
                 ["Portfolio", "/portfolio"],
                 ["Industries", "/industries"],
                 ["Contact", "/contact"],
+                ["Login", "/login"],
                 ["Privacy Policy", "/privacy-policy"],
               ] as [string, string][]).map(([label, href]) => (
                 <li key={label}><Link href={href} className="brelyx-footer-link">{label}</Link></li>

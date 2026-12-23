@@ -281,11 +281,7 @@ export default function Header() {
                 >
                   Logout
                 </Link>
-              ) : (
-                <Link href="/login" className="brelyx-mobile-nav-row" onClick={() => setMenuOpen(false)}>
-                  Login
-                </Link>
-              )}
+              ) : null}
             </div>
 
             <LetsTalkButton onOptionSelect={() => setMenuOpen(false)} />
@@ -449,11 +445,7 @@ export default function Header() {
               >
                 Logout
               </button>
-            ) : (
-              <Link href="/login" className="brelyx-nav-link hidden md:inline-flex">
-                Login
-              </Link>
-            )}
+            ) : null}
             <LetsTalkButton wrapClassName="lt-talk-wrap hidden md:inline-flex" />
             <button
               className={`brelyx-hamburger ${menuOpen ? "open" : ""}`}

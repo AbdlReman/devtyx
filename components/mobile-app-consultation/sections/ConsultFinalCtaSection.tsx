@@ -23,8 +23,8 @@ export default function ConsultFinalCtaSection() {
           {" · "}
           <a href="tel:+923020058237" style={{ color: "inherit" }}>+92 302 0058237</a>
           {" · "}
-          <a href="https://wa.me/923417547700" target="_blank" rel="noopener noreferrer" style={{ color: "inherit" }}>
-            WhatsApp +92 341 7547700
+          <a href="https://wa.me/923020058237" target="_blank" rel="noopener noreferrer" style={{ color: "inherit" }}>
+            WhatsApp +92 302 0058237
           </a>
         </p>
       </div>

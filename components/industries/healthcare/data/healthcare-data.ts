@@ -69,15 +69,15 @@ export const portfolioProjects = [
     desc: "Medical and surgical instruments platform structured for easy product browsing and B2B/buyer inquiries.",
     href: "/portfolio/value-surgical",
     image: "/images/industries/valuesurgical.jpg",
-    alt: "Value Surgical catalogue on a laptop and phone",
+    alt: "Value Surgical catalog on a laptop and phone",
     position: "center",
   },
   {
-    title: "MyIDoc USA",
+    title: "MYiDocUSA",
     desc: "Oncology and hematology telehealth website built for patient education, specialist profiles, and consultation booking.",
     href: "/portfolio/myidocusa",
     image: "/images/industries/MYiDocUSA.jpg",
-    alt: "MyIDoc USA telehealth website on desktop screens",
+    alt: "MYiDocUSA telehealth website on desktop screens",
     position: "center",
   },
 ];

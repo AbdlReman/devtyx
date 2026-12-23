@@ -5,6 +5,7 @@ import Link from "next/link";
 import { useMemo, useState } from "react";
 import type { Project } from "@/lib/models/project";
 import { isOptimizableImageSrc } from "@/lib/image";
+import { formatCategoryLabel, getCaseStudyCopy } from "@/lib/portfolio-display";
 import { slugify } from "@/lib/slugify";
 
 export default function PortfolioGridSection({ projects }: { projects: Project[] }) {
@@ -12,14 +13,14 @@ export default function PortfolioGridSection({ projects }: { projects: Project[]
   const [filterOpen, setFilterOpen] = useState(false);
 
   const portfolioCategories = useMemo(
-    () => ["All", ...Array.from(new Set(projects.map((p) => p.category)))],
+    () => ["All", ...Array.from(new Set(projects.map((p) => formatCategoryLabel(p.category))))],
     [projects]
   );
 
   const filtered =
     activeCategory === "All"
       ? projects
-      : projects.filter((p) => p.category === activeCategory);
+      : projects.filter((p) => formatCategoryLabel(p.category) === activeCategory);
 
   return (
     <section className="lt-section">
@@ -32,7 +33,7 @@ export default function PortfolioGridSection({ projects }: { projects: Project[]
             aria-expanded={filterOpen}
             onClick={() => setFilterOpen((v) => !v)}
           >
-            <span>Filter: {activeCategory}</span>
+            <span>Filter: {formatCategoryLabel(activeCategory)}</span>
             <svg className="lt-filter-toggle-chevron" width="14" height="14" viewBox="0 0 24 24" fill="none">
               <path d="M6 9l6 6 6-6" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
             </svg>
@@ -48,7 +49,7 @@ export default function PortfolioGridSection({ projects }: { projects: Project[]
                 }}
                 className={`lt-filter-tab${activeCategory === cat ? " active" : ""}`}
               >
-                {cat}
+                {formatCategoryLabel(cat)}
               </button>
             ))}
           </div>
@@ -56,7 +57,9 @@ export default function PortfolioGridSection({ projects }: { projects: Project[]
 
         <div style={{ display: "grid", gap: "1.75rem", gridTemplateColumns: "repeat(3, minmax(0,1fr))" }}
           className="lt-portfolio-grid">
-          {filtered.map((project) => (
+          {filtered.map((project) => {
+            const study = getCaseStudyCopy(project);
+            return (
             <Link key={project.slug} href={`/portfolio/${slugify(project.slug)}`} className="lt-card">
               <div className="lt-card-img lt-card-img-wide">
                 <Image
@@ -70,7 +73,7 @@ export default function PortfolioGridSection({ projects }: { projects: Project[]
                   <div className="lt-card-hover-btn-inner">View Project →</div>
                 </div>
                 <div style={{ position: "absolute", bottom: "0.75rem", left: "0.875rem", display: "flex", gap: "0.5rem", alignItems: "center" }}>
-                  <span className="lt-card-cat">{project.category}</span>
+                  <span className="lt-card-cat">{formatCategoryLabel(project.category)}</span>
                   {project.year && (
                     <span style={{ fontSize: "0.65rem", color: "#6B7280", fontWeight: 600, background: "rgba(255,255,255,0.9)", padding: "0.2rem 0.5rem", borderRadius: "0.4rem" }}>
                       {project.year}
@@ -83,6 +86,11 @@ export default function PortfolioGridSection({ projects }: { projects: Project[]
                 <div className="lt-card-excerpt" style={{ WebkitLineClamp: 2, display: "-webkit-box", WebkitBoxOrient: "vertical", overflow: "hidden" }}>
                   {project.tagline}
                 </div>
+                <div className="portfolio-csr">
+                  <p><strong>Challenge:</strong> {study.challenge}</p>
+                  <p><strong>Solution:</strong> {study.solution}</p>
+                  <p><strong>Result:</strong> {study.result}</p>
+                </div>
                 <div style={{ display: "flex", flexWrap: "wrap", gap: "0.4rem", paddingTop: "0.25rem" }}>
                   {(project.tech ?? []).slice(0, 3).map((t) => (
                     <span key={t} className="lt-tech-tag">{t}</span>
@@ -93,7 +101,8 @@ export default function PortfolioGridSection({ projects }: { projects: Project[]
                 </div>
               </div>
             </Link>
-          ))}
+            );
+          })}
         </div>
 
         {filtered.length === 0 && (
