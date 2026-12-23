@@ -86,7 +86,7 @@ export const legacyProjects: ProjectInput[] = [
     year: "2024",
   },
   {
-    slug: "myidoc-usa",
+    slug: "myidocusa",
     title: "MyIDoc USA",
     tagline: "Telehealth Clinic Platform",
     description: "A highly ranked US telehealth clinic platform connecting patients with medical experts from the comfort of home.",

@@ -75,7 +75,7 @@ export const portfolioProjects = [
   {
     title: "MyIDoc USA",
     desc: "Oncology and hematology telehealth website built for patient education, specialist profiles, and consultation booking.",
-    href: "/portfolio/myidoc-usa",
+    href: "/portfolio/myidocusa",
     image: "/images/industries/MYiDocUSA.jpg",
     alt: "MyIDoc USA telehealth website on desktop screens",
     position: "center",

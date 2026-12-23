@@ -22,10 +22,12 @@ const nextConfig: NextConfig = {
   },
   async redirects() {
     return [
-      // Portfolio slugs must be lowercase; live DB still has "Matrimonial".
+      // Next.js redirect matching is case-insensitive, so a Matrimonial →
+      // matrimonial rule also matches /portfolio/matrimonial and loops.
+      // Mixed-case portfolio slugs are canonicalized in app/portfolio/[slug].
       {
-        source: "/portfolio/Matrimonial",
-        destination: "/portfolio/matrimonial",
+        source: "/portfolio/myidoc-usa",
+        destination: "/portfolio/myidocusa",
         permanent: true,
       },
       {

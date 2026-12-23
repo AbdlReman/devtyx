@@ -96,7 +96,7 @@ export const coreIndustries: IndustryCard[] = [
     featured: [
       { title: "ENT & Rhinoplasty Hub", href: "/portfolio/ent-rhinoplasty-hub" },
       { title: "Value Surgical", href: "/portfolio/value-surgical" },
-      { title: "MyIDoc USA", href: "/portfolio/myidoc-usa" },
+      { title: "MyIDoc USA", href: "/portfolio/myidocusa" },
     ],
     cta: "Explore Healthcare Solutions →",
   },
