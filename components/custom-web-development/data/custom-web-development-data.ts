@@ -128,21 +128,21 @@ export const techStack = [
 export const packages = [
   {
     name: "Starter",
-    price: "$399",
+    price: "$300 – $600",
     days: "5 days",
     includes:
       "Up to 5 responsive pages, modern UI, mobile and tablet optimisation, contact form, basic SEO, social integration",
   },
   {
     name: "Professional",
-    price: "$599",
+    price: "$600 – $1,200",
     days: "10 days",
     includes:
       "Up to 10 custom pages, custom UI/UX, CMS or dynamic content, API and third-party integrations, advanced SEO, analytics, deployment",
   },
   {
     name: "Enterprise",
-    price: "$999",
+    price: "$1,200+",
     days: "20 days",
     includes:
       "Fully custom web application, advanced UI/UX, custom back end and database, authentication, admin dashboard, payments and integrations, cloud deployment, post-launch support",
@@ -303,7 +303,7 @@ export const faqItems = [
   },
   {
     q: "How much do custom web development services cost?",
-    a: "Cost depends on scope, integrations, user roles and timeline. DEVTYX publishes starting packages at $399, $599 and $999 on our web and custom software page, and quotes larger platforms after discovery with an itemised estimate.",
+    a: "Cost depends on scope, integrations, user roles and timeline. DEVTYX publishes packages at $300–$600 (Starter), $600–$1,200 (Professional) and $1,200+ (Enterprise) on our web and custom software page, and quotes larger platforms after discovery with an itemised estimate.",
   },
   {
     q: "How long does custom web development take?",

@@ -4,7 +4,7 @@
     "serviceSlug": "web-custom-software",
     "serviceTitle": "Web & Custom Software",
     "name": "Starter",
-    "price": "$399",
+    "price": "$300 – $600",
     "deliveryTime": "5 Days",
     "description": "A professional, responsive website for businesses that need a strong and modern online presence.",
     "features": [
@@ -23,7 +23,7 @@
     "serviceSlug": "web-custom-software",
     "serviceTitle": "Web & Custom Software",
     "name": "Professional",
-    "price": "$599",
+    "price": "$600 – $1,200",
     "deliveryTime": "10 Days",
     "description": "A high-performance website or web application with advanced functionality, integrations, and a scalable foundation.",
     "features": [
@@ -44,7 +44,7 @@
     "serviceSlug": "web-custom-software",
     "serviceTitle": "Web & Custom Software",
     "name": "Enterprise",
-    "price": "$999",
+    "price": "$1,200+",
     "deliveryTime": "20 Days",
     "description": "A fully customized web platform built for complex business requirements, integrations, scalability, and long-term growth.",
     "features": [

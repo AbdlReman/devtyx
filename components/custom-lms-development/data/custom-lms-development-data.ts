@@ -277,7 +277,7 @@ export const faqItems = [
   },
   {
     q: "How much does custom LMS development cost?",
-    a: "As a planning estimate, DEVTYX sees focused MVPs at about $1,000 to $10,000, full-featured platforms at $4,000 to $20,000 and enterprise or multi-tenant systems from $20,000 — quoted after discovery with an itemised estimate. Small course websites can start from our $399 to $999 web packages.",
+    a: "As a planning estimate, DEVTYX sees focused MVPs at about $1,000 to $10,000, full-featured platforms at $4,000 to $20,000 and enterprise or multi-tenant systems from $20,000 — quoted after discovery with an itemised estimate. Small course websites can start from our $300 to $1,200+ web packages.",
   },
   {
     q: "How long does it take to build a custom LMS?",
