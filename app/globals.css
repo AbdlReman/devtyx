@@ -4721,6 +4721,7 @@ body {
   color: #111827;
   margin-bottom: 0.35rem;
   line-height: 1.2;
+  overflow-wrap: anywhere;
 }
 .lt-pricing-delivery {
   font-size: 0.78rem;

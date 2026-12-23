@@ -66,7 +66,7 @@
     "serviceSlug": "mobile-experience",
     "serviceTitle": "Mobile & Experience",
     "name": "Starter",
-    "price": "$699",
+    "price": "Starting at $699",
     "deliveryTime": "21 Days",
     "description": "A polished mobile application for businesses looking to establish a reliable presence on iOS and Android.",
     "features": [
@@ -86,7 +86,7 @@
     "serviceSlug": "mobile-experience",
     "serviceTitle": "Mobile & Experience",
     "name": "Professional",
-    "price": "$799",
+    "price": "Starting at $799",
     "deliveryTime": "45 Days",
     "description": "A complete cross-platform mobile application with advanced functionality, integrations, and a production-ready user experience.",
     "features": [
@@ -110,7 +110,7 @@
     "serviceSlug": "mobile-experience",
     "serviceTitle": "Mobile & Experience",
     "name": "Enterprise",
-    "price": "$999",
+    "price": "Starting at $999",
     "deliveryTime": "75 Days",
     "description": "A scalable enterprise mobile platform engineered for complex workflows, integrations, high performance, and long-term growth.",
     "features": [
@@ -136,7 +136,7 @@
     "serviceSlug": "data-ai",
     "serviceTitle": "AI & Data",
     "name": "Starter",
-    "price": "$799",
+    "price": "Starting at $799",
     "deliveryTime": "14 Days",
     "description": "A practical AI or data solution designed to automate a focused business task or unlock useful insights.",
     "features": [
@@ -156,7 +156,7 @@
     "serviceSlug": "data-ai",
     "serviceTitle": "AI & Data",
     "name": "Professional",
-    "price": "$899",
+    "price": "Starting at $899",
     "deliveryTime": "30 Days",
     "description": "An intelligent data solution combining AI, automation, analytics, and custom integrations to solve real business problems.",
     "features": [
@@ -179,7 +179,7 @@
     "serviceSlug": "data-ai",
     "serviceTitle": "AI & Data",
     "name": "Enterprise",
-    "price": "$999",
+    "price": "Starting at $999",
     "deliveryTime": "60 Days",
     "description": "A production-scale AI and data platform designed for advanced automation, machine learning, analytics, and intelligent decision-making.",
     "features": [

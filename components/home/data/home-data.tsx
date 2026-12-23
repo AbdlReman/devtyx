@@ -145,7 +145,7 @@ export const faqItems = [
   },
   {
     q: "How is pricing structured?",
-    a: "Our engagement models range from fixed-price projects to monthly retainers. We share detailed pricing after a discovery call to ensure the best fit for your needs and budget.",
+    a: "Published packages start at $299 for UI/UX design, $300 for websites, $399 for digital strategy, $499 for cloud and DevOps, $699 for mobile apps, and $799 for data and AI. Larger platforms are scoped after a discovery call, and we also offer monthly retainers.",
   },
   {
     q: "How do we get started?",

@@ -4,7 +4,7 @@ import { useActionState, useEffect, useRef } from "react";
 import { createPortal } from "react-dom";
 import { submitContactMessage, type ContactActionState } from "@/lib/actions/contact";
 
-const budgetOptions = ["Under $10K", "$10K – $50K", "$50K – $150K", "$150K – $500K", "$500K+"] as const;
+const budgetOptions = ["Under $1K", "$1K – $5K", "Under $10K", "$10K – $50K", "$50K – $150K", "$150K – $500K", "$500K+"] as const;
 
 export default function QuickInquiryModal({
   open,
